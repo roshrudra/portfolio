@@ -4,7 +4,7 @@ The portfolio ships with a Git-backed editor at `/admin/`, powered by [Sveltia C
 
 The content schema lives in [`admin/config.yml`](../admin/config.yml). The public shell lives in [`admin/index.html`](../admin/index.html).
 
-> **Current state:** the repository is live at [`roshrudra/portfolio`](https://github.com/roshrudra/portfolio), the target domain is `https://rudraroshan.pages.dev/`, and the authenticator Worker is deployed at `https://sveltia-cms-auth.rudraroshan.workers.dev` (already set as `base_url` in `admin/config.yml`). GitHub sign-in on the live site still needs the GitHub App credentials from steps 2–3 below, and the Cloudflare Pages project (`rudraroshan`) is connected to the repository and live at `https://rudraroshan.pages.dev/`. Locally, the preview's **Work with Local Repository** option works without any GitHub setup.
+> **Current state:** the repository is live at [`roshrudra/portfolio`](https://github.com/roshrudra/portfolio), the site is live at `https://rudraroshan.pages.dev/`, and the authenticator Worker is deployed at `https://sveltia-cms-auth.rudraroshan.workers.dev` (set as `base_url` in `admin/config.yml`). The Worker has `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` and `ALLOWED_DOMAINS=rudraroshan.pages.dev` configured for the GitHub App. The GitHub sign-in flow starts correctly from `https://rudraroshan.pages.dev/admin/`; the steps below document how the setup was built and how to recreate it. Locally, the preview's **Work with Local Repository** option works without any GitHub setup.
 
 ## How authentication works
 
@@ -160,7 +160,7 @@ Open `http://localhost:8125/admin/` while `npm run preview` is running.
 
 - **Work with Local Repository:** on localhost, Sveltia shows this option. In Chromium-based browsers (Chrome, Edge, Brave, Arc) you can grant access to the project root folder and edit the JSON files directly. Run `npm run build` afterwards. This needs no GitHub setup.
 - **GitHub sign-in from localhost:** if `ALLOWED_DOMAINS` contains only `rudraroshan.pages.dev`, GitHub sign-in from `localhost` is rejected. To test OAuth locally, temporarily add `localhost` to `ALLOWED_DOMAINS` (and redeploy the Worker), and make sure the GitHub App callback points at your Worker.
-- **Before the GitHub App credentials are set:** the Worker is deployed and `backend.base_url` is configured, but sign-in still fails until `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` are set on the Worker and the app is installed on `roshrudra/portfolio`. Use local repository mode in the meantime.
+- **If GitHub sign-in fails:** confirm the Worker has `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` and `ALLOWED_DOMAINS=rudraroshan.pages.dev`, and that the GitHub App is installed on `roshrudra/portfolio`. Use local repository mode in the meantime.
 
 ## Troubleshooting
 
