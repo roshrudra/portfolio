@@ -127,10 +127,10 @@ A few rules the build enforces or relies on:
 The CV is generated on every build from the single template with `"activeTemplate": true` in `content/resumes/`. The build writes three files into `dist/`:
 
 - `resume.pdf` — the download linked from the header and career sidebar;
-- `resume-digital.pdf` — link labels as clickable hyperlinks without printed URLs;
-- `resume-print.pdf` — adds the URL line under each header contact link.
+- `resume-digital.pdf` — social bar labels as clickable hyperlinks without printed URLs;
+- `resume-print.pdf` — adds the URL line under each social-bar link, as in the header profile bar.
 
-`resume.pdf` equals the digital variant unless the active template sets `header.showLinkUrls` to `true`, in which case it uses the print variant. By default the header and career links download it as `Rudra-Roshan-CV.pdf`.
+`resume.pdf` equals the digital variant unless the active template sets `header.showLinkUrls` to `true`, in which case it uses the print variant. The active template (`template-1.json`) sets it to `true` and fills `linkedinUrl`, `orcidUrl` and `portfolioUrl`, so the CV shows a **LinkedIn | ORCID | Portfolio** bar with icons and URLs under the academic profile. By default the header and career links download it as `Rudra-Roshan-CV.pdf`.
 
 **Resume with image (as-is):** the career credentials card also offers **Download resume with image**, which downloads `Rudra-Roshan-Resume-with-Image.pdf`. That file is the original PDF stored at `media/resume-with-image.pdf`; the build only copies it verbatim (format, photo, layout and metadata are untouched) and links it at `/media/resume-with-image.pdf`. To replace it, overwrite `media/resume-with-image.pdf` with the new file using the same name. Its button label is editable as `resumeImageLabel` under Career → Credentials in the CMS.
 
@@ -138,6 +138,7 @@ Useful details:
 
 - **Templates:** `template-1.json` — *Chambers — Parchment* (active) and `template-2.json` — *Chambers — Forest Ink* (inactive alternate). Switch which one is active by editing the booleans; exactly one should be `true`. Both carry an optional `icon` on their left-column *Skills & interests* extra section.
 - **Theme presets:** `parchment`, `forest-ink`, `oxford`, `sand`, `slate`, `rose`, or `custom` with hex `sidebarColor` and `headingColor`.
+- **Profiles:** the contact meta list includes GitHub, LinkedIn, ORCID and the portfolio link; edit them under Contact → Contact details. `content/site.json` holds `github`, `linkedin` and `orcid`, which are emitted in the Person `sameAs` JSON-LD for search engines. The CV header accepts `githubUrl`, `linkedinUrl`, `orcidUrl` and `portfolioUrl` and renders whichever are filled as the icon social bar (GitHub, LinkedIn, ORCID, Portfolio).
 - **Layout:** fixed two-column A4. Left-sidebar headers and the phone, email and location lines carry emoji icons (📞 ✉ 📍, 📚 education, 💻 expertise, 🏆 honours, 🏅 certifications); right-column headers are clean, unindented text. Optional extra sections accept an emoji `icon` for left-column headings and never show one in the right column. The current CV is **2 pages**.
 - **Page-length warning:** if the CV flows past three pages (and has no extra sections), the build prints a warning with the page count. Trim bullets or lines in the template to bring it back.
 - **Previewing:** open `dist/resume.pdf` in any PDF reader, or use the preview server at `http://localhost:8125/resume.pdf`. Text is selectable, links are live and document metadata (title, author, subject) is set.

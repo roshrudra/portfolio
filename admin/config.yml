@@ -707,6 +707,16 @@ collections:
           - name: github
             label: GitHub URL
             widget: string
+          - name: linkedin
+            label: LinkedIn URL
+            widget: string
+            required: false
+            hint: Added to the Person sameAs metadata for search engines.
+          - name: orcid
+            label: ORCID URL
+            widget: string
+            required: false
+            hint: Added to the Person sameAs metadata for search engines.
           - name: seo
             label: Search & social
             widget: object
@@ -791,6 +801,11 @@ collections:
             label: LinkedIn URL
             widget: string
             required: false
+          - name: orcidUrl
+            label: ORCID URL
+            widget: string
+            required: false
+            hint: e.g. https://orcid.org/0000-0000-0000-0000
           - name: portfolioUrl
             label: Portfolio URL
             widget: string

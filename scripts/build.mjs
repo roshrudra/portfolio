@@ -118,6 +118,8 @@ if (!site.url.endsWith("/")) {
 
 site.seo = { ...site.seo };
 site.github = site.github || "";
+site.linkedin = site.linkedin || "";
+site.orcid = site.orcid || "";
 
 home.ledeHtml = inline(home.lede);
 home.stats = home.stats || [];
@@ -279,7 +281,7 @@ const structuredData = {
       "Alternative Dispute Resolution",
       "Legal Research and Writing"
     ],
-    sameAs: [site.github].filter(Boolean)
+    sameAs: [site.github, site.linkedin, site.orcid].filter(Boolean)
   }
 };
 site.seo.jsonLd = JSON.stringify(structuredData, null, 2).replace(/</g, "\\u003c");

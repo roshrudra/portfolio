@@ -20,8 +20,8 @@ import {
 
 const PAGE_WIDTH = 595.28;
 const PAGE_HEIGHT = 841.89;
-const TOP = 42;
-const BOTTOM = 804;
+const TOP = 36;
+const BOTTOM = 808;
 const SIDEBAR = { x: 21, top: 26, width: 186, height: 790 };
 const LEFT = { x: 28, width: 166 };
 const HEADING_LEFT = { x: 24, width: 170 };
@@ -385,6 +385,8 @@ const prepareItem = (fonts, item, columnWidth) => {
     return item;
   }
   if (item.kind === "socialBar") {
+    const showUrls = item.variant === "print";
+    item.showUrls = showUrls;
     const labelFont = fontForSegment(fonts, { bold: true, fontFamily: item.fontFamily }, item.fontFamily);
     const urlFont = fontForSegment(fonts, { fontFamily: item.bodyFamily }, item.bodyFamily);
     item.iconGap = 7;
@@ -396,7 +398,7 @@ const prepareItem = (fonts, item, columnWidth) => {
     });
     const slotWidth = columnWidth / item.links.length;
     item.slots = item.links.map((link, index) => {
-      if (item.variant === "print" && link.urlWidth > slotWidth - 8) {
+      if (showUrls && link.urlWidth > slotWidth - 8) {
         link.urlSizeEff = Math.max(6, (item.urlSize * (slotWidth - 8)) / link.urlWidth);
         link.urlWidth = urlFont.widthOfTextAtSize(link.displayUrl, link.urlSizeEff);
       }
@@ -404,12 +406,10 @@ const prepareItem = (fonts, item, columnWidth) => {
     });
     item.slotGap = 0;
     const labelLine = item.labelSize * 1.3;
-    const urlLine =
-      item.variant === "print"
-        ? Math.max(...item.links.map((link) => (link.urlSizeEff || item.urlSize) * 1.3))
-        : 0;
-    item.height =
-      18 + labelLine + (item.variant === "print" ? 3 + urlLine : 0) + (item.spaceAfter || 0);
+    const urlLine = showUrls
+      ? Math.max(...item.links.map((link) => (link.urlSizeEff || item.urlSize) * 1.3))
+      : 0;
+    item.height = 15 + labelLine + (showUrls ? 2.5 + urlLine : 0) + (item.spaceAfter || 0);
     item.lines = [{ pieces: [], height: item.height - (item.spaceAfter || 0), maxSize: item.labelSize }];
     return item;
   }
@@ -582,7 +582,7 @@ const drawColumn = (doc, page, fonts, entries, column, links, icons) => {
       item.slots.forEach((slot, index) => {
         const link = item.links[index];
         const groupX = column.x + slot.x + (slot.width - link.groupWidth) / 2;
-        const labelTop = barTop + 9;
+        const labelTop = barTop + 6.5;
         if (icons?.[link.icon]) {
           page.drawImage(icons[link.icon], {
             x: groupX,
@@ -598,11 +598,11 @@ const drawColumn = (doc, page, fonts, entries, column, links, icons) => {
           size: item.labelSize,
           color: item.color || COLORS.heading
         });
-        if (item.variant === "print") {
+        if (item.showUrls) {
           const urlX = column.x + slot.x + (slot.width - link.urlWidth) / 2;
           page.drawText(link.displayUrl, {
             x: urlX,
-            y: PAGE_HEIGHT - (labelTop + item.labelSize * 1.3 + 3 + (link.urlSizeEff || item.urlSize) * 0.82),
+            y: PAGE_HEIGHT - (labelTop + item.labelSize * 1.3 + 2.5 + (link.urlSizeEff || item.urlSize) * 0.82),
             font: urlFont,
             size: link.urlSizeEff || item.urlSize,
             color: hex("#64748B")
@@ -760,7 +760,7 @@ const heading = (
       fontFamily,
       alignName: !rightColumn,
       spaceBefore: spaceBefore ?? (rightColumn ? 0 : 10),
-      spaceAfter: 10,
+      spaceAfter: rightColumn ? 8 : 10,
       keepWithNext: true
     }
   );
@@ -950,6 +950,14 @@ const buildRightItems = (fonts, resume, variant = "digital") => {
       displayUrl: displayUrl(header.linkedinUrl)
     });
   }
+  if (header.orcidUrl && String(header.orcidUrl).trim()) {
+    socialLinks.push({
+      icon: "orcid",
+      label: "ORCID",
+      url: normalizeLink(header.orcidUrl),
+      displayUrl: displayUrl(header.orcidUrl)
+    });
+  }
   if (header.portfolioUrl && String(header.portfolioUrl).trim()) {
     socialLinks.push({
       icon: "briefcase",
@@ -970,8 +978,8 @@ const buildRightItems = (fonts, resume, variant = "digital") => {
       fontFamily: fontsChoice.heading,
       bodyFamily: fontsChoice.body,
       color: headingRgb,
-      spaceBefore: 10,
-      spaceAfter: 16,
+      spaceBefore: 6,
+      spaceAfter: 8,
       keepWithNext: true
     });
   }
@@ -1060,7 +1068,7 @@ const applyExtraSections = (fonts, resume, leftItems, rightItems) => {
       } else {
         target.push(
           bullet(fonts, itemText, {
-            spaceAfter: 4,
+            spaceAfter: 3,
             xOffset: leftDetailOffset,
             size: bodySize,
             fontFamily: fontsChoice.body
@@ -1083,6 +1091,7 @@ export const buildResumePdf = async ({ root, contentDir, distDir }) => {
     pin: await embedIcon("location-pin.png"),
     github: await embedIcon("github.png"),
     linkedin: await embedIcon("linkedin.png"),
+    orcid: await embedIcon("orcid.png"),
     briefcase: await embedIcon("briefcase.png")
   };
 

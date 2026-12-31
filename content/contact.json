@@ -28,6 +28,24 @@
       "value": "",
       "linkLabel": "@roshrudra",
       "url": "https://github.com/roshrudra"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "",
+      "linkLabel": "in/rudraroshan",
+      "url": "https://www.linkedin.com/in/rudraroshan"
+    },
+    {
+      "label": "ORCID",
+      "value": "",
+      "linkLabel": "0009-0002-9569-3091",
+      "url": "https://orcid.org/0009-0002-9569-3091"
+    },
+    {
+      "label": "Portfolio",
+      "value": "",
+      "linkLabel": "rudraroshan.pages.dev",
+      "url": "https://rudraroshan.pages.dev/"
     }
   ],
   "form": {
