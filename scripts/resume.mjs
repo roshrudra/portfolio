@@ -1013,10 +1013,10 @@ const buildRightItems = (fonts, resume, variant = "digital") => {
     );
     entry.lines.forEach((line, lineIndex) => {
       items.push(
-        textItem(fonts, line, {
+        bullet(fonts, line, {
           size: bodySize,
           leading: 1.42,
-          spaceAfter: lineIndex === entry.lines.length - 1 ? 4 : 4,
+          spaceAfter: lineIndex === entry.lines.length - 1 ? 8 : 4,
           fontFamily: fontsChoice.body
         })
       );
