@@ -136,6 +136,19 @@ body {
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
+/* ---------- Scales-of-justice mark ---------- */
+
+.scales-icon {
+  display: inline-block;
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  border-radius: 0.18em;
+  background: url("/assets/scales.svg") center / contain no-repeat;
+  vertical-align: -0.22em;
+  font-style: normal;
+}
+
 body::before {
   content: "";
   position: fixed;
@@ -450,7 +463,7 @@ svg {
 
 .primary-nav a {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 6px;
   padding: 8px 0;
   color: var(--muted);
@@ -463,9 +476,18 @@ svg {
 }
 
 .primary-nav a span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   color: var(--accent-text);
   font-size: 0.52rem;
   opacity: 0.7;
+}
+
+.primary-nav .scales-icon {
+  width: 13px;
+  height: 13px;
+  border-radius: 2px;
 }
 
 .primary-nav a:hover,
@@ -663,15 +685,13 @@ body.nav-open .menu-toggle span:last-child {
 
 .hero-watermark {
   position: absolute;
-  right: -0.06em;
-  bottom: -0.34em;
+  right: clamp(-150px, -6vw, -60px);
+  bottom: clamp(-190px, -11vw, -100px);
   z-index: -1;
-  color: var(--text);
-  font-family: var(--font-display);
-  font-size: clamp(24rem, 46vw, 44rem);
-  font-weight: 300;
-  line-height: 1;
-  opacity: 0.035;
+  width: clamp(24rem, 44vw, 42rem);
+  aspect-ratio: 1;
+  background: url("/assets/scales.svg") center / contain no-repeat;
+  opacity: 0.07;
   pointer-events: none;
   user-select: none;
 }
@@ -828,10 +848,19 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .hero-role-no {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--accent-text);
   font-family: var(--font-mono);
   font-size: 0.58rem;
   letter-spacing: 0.1em;
+}
+
+.hero-role-no .scales-icon {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
 }
 
 .hero-visual {
@@ -945,18 +974,12 @@ body.nav-open .menu-toggle span:last-child {
   right: 16px;
   bottom: 14px;
   z-index: 3;
-  display: grid;
-  place-items: center;
   width: 46px;
   height: 46px;
-  border: 1px solid rgba(243, 237, 224, 0.55);
-  border-radius: 50%;
-  background: rgba(13, 20, 17, 0.5);
-  color: #f0cb86;
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
+  border: 1px solid rgba(240, 203, 134, 0.7);
+  border-radius: 8px;
+  background: #000 url("/assets/scales.svg") center / 86% no-repeat;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
 }
 
 .portrait-cross {
@@ -1087,6 +1110,12 @@ body.nav-open .menu-toggle span:last-child {
   line-height: 1.2;
 }
 
+.visual-note span.scales-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+}
+
 .visual-note p {
   color: var(--muted);
   font-family: var(--font-mono);
@@ -1197,11 +1226,9 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .signal-track i {
-  color: rgba(17, 26, 20, 0.55);
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-style: normal;
-  line-height: 1;
+  width: 19px;
+  height: 19px;
+  border-radius: 3px;
 }
 
 .signal-strip:hover .signal-track {
@@ -1239,7 +1266,16 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .section-index span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--accent-text);
+}
+
+.section-index .scales-icon {
+  width: 15px;
+  height: 15px;
+  border-radius: 2px;
 }
 
 .section-index::after {
@@ -2043,11 +2079,13 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .dialog-body h4::before {
-  content: "§";
-  color: var(--accent-text);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: url("/assets/scales.svg") center / contain no-repeat;
 }
 
 .dialog-body p {
@@ -2303,14 +2341,14 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .career-list li::before {
-  content: "§";
+  content: "";
   position: absolute;
-  top: 0.05em;
+  top: 0.26em;
   left: 0;
-  color: var(--accent-text);
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  line-height: 1.9;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: url("/assets/scales.svg") center / contain no-repeat;
 }
 
 .career-list strong {
@@ -2533,11 +2571,13 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .record-card h4::before {
-  content: "§";
-  color: var(--accent-text);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 2px;
+  background: url("/assets/scales.svg") center / contain no-repeat;
 }
 
 .record-card ul {
@@ -2597,17 +2637,15 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .section--contact::before {
-  content: "§";
+  content: "";
   position: absolute;
-  right: -0.04em;
-  bottom: -0.38em;
+  right: clamp(-150px, -5vw, -60px);
+  bottom: clamp(-160px, -8vw, -80px);
   z-index: -1;
-  color: #f3ede0;
-  font-family: var(--font-display);
-  font-size: clamp(20rem, 40vw, 38rem);
-  font-weight: 300;
-  line-height: 1;
-  opacity: 0.025;
+  width: clamp(20rem, 38vw, 36rem);
+  aspect-ratio: 1;
+  background: url("/assets/scales.svg") center / contain no-repeat;
+  opacity: 0.045;
   pointer-events: none;
 }
 
@@ -2918,18 +2956,23 @@ body.nav-open .menu-toggle span:last-child {
 }
 
 .error-page::before {
-  content: "§";
+  content: "";
   position: absolute;
-  right: -0.04em;
-  bottom: -0.4em;
+  right: clamp(-170px, -6vw, -70px);
+  bottom: clamp(-190px, -10vw, -90px);
   z-index: -1;
-  color: var(--text);
-  font-family: var(--font-display);
-  font-size: clamp(22rem, 48vw, 46rem);
-  font-weight: 300;
-  line-height: 1;
-  opacity: 0.035;
+  width: clamp(22rem, 46vw, 44rem);
+  aspect-ratio: 1;
+  background: url("/assets/scales.svg") center / contain no-repeat;
+  opacity: 0.045;
   pointer-events: none;
+}
+
+/* Soften the large watermarks on parchment so the black tile stays unobtrusive. */
+:root[data-theme="light"] .hero-watermark,
+:root[data-theme="light"] .section--contact::before,
+:root[data-theme="light"] .error-page::before {
+  opacity: 0.035;
 }
 
 .error-inner {

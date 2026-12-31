@@ -15,7 +15,6 @@
       try {
         var stored = localStorage.getItem("rudra-portfolio-theme");
         if (stored === "light" || stored === "dark") theme = stored;
-        else if (window.matchMedia("(prefers-color-scheme: light)").matches) theme = "light";
       } catch (error) {}
       root.setAttribute("data-theme", theme);
       root.classList.add("js");

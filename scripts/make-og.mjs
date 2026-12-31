@@ -11,6 +11,12 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const portrait = await readFile(path.join(ROOT, "media", "rudra-roshan.jpg"));
 const portraitUri = `data:image/jpeg;base64,${portrait.toString("base64")}`;
+const scalesFile = await readFile(path.join(ROOT, "assets", "scales.svg"), "utf8");
+const scalesPaths = scalesFile.match(
+  /<g transform="translate\(0 1280\) scale\(0\.1 -0\.1\)"[^>]*>([\s\S]*?)<\/g>/
+)[1];
+const scalesMark = (x, y, size, fill) =>
+  `<g transform="translate(${x} ${y}) scale(${size / 1280})"><g transform="translate(0 1280) scale(0.1 -0.1)" fill="${fill}" stroke="none">${scalesPaths}</g></g>`;
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
@@ -47,7 +53,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <rect width="1200" height="630" fill="url(#glow)"/>
   <rect width="1200" height="630" fill="url(#ox)"/>
 
-  <text x="1150" y="690" text-anchor="end" font-family="'Iowan Old Style', Palatino, Georgia, serif" font-size="470" fill="#151e1a">§</text>
+  ${scalesMark(700, 160, 640, "#151e1a")}
   <circle cx="990" cy="302" r="286" fill="none" stroke="#d8a84e" stroke-opacity=".2" stroke-width="1.5"/>
   <circle cx="990" cy="302" r="248" fill="none" stroke="#d8a84e" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="2 10"/>
 
@@ -93,8 +99,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <rect x="850" y="124" width="270" height="270" fill="#d8a84e" fill-opacity=".1"/>
   <rect x="850" y="124" width="270" height="270" fill="none" stroke="#f3ede0" stroke-opacity=".2"/>
 
-  <rect x="1076" y="350" width="34" height="34" fill="#0d1411" fill-opacity=".55" stroke="#f3ede0" stroke-opacity=".5" rx="17"/>
-  <text x="1093" y="373" text-anchor="middle" font-family="'Iowan Old Style', Palatino, Georgia, serif" font-size="18" fill="#f0cb86">§</text>
+  <rect x="1074" y="348" width="38" height="38" rx="7" fill="#000000"/>
+  ${scalesMark(1079, 353, 28, "#f0cb86")}
 
   <g transform="translate(852, 414)">
     <rect x="0" y="2" width="3" height="11" fill="#d8a84e" fill-opacity=".45"/>
