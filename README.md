@@ -171,7 +171,7 @@ The source is live at [`roshrudra/portfolio`](https://github.com/roshrudra/portf
    - Environment variable: `NODE_VERSION=20` (or `22`)
 
    `dist/` already contains `_headers`, `404.html`, `robots.txt`, `sitemap.xml` and the generated PDFs.
-2. **Domain:** `https://rudraroshan.pages.dev/` is already wired into `content/site.json` → `url` (canonical, Open Graph, JSON-LD, sitemap and robots all derive from it) and into `admin/config.yml` → `site_url` / `display_url`, and the social card shows `RUDRAROSHAN.PAGES.DEV`. Keep the Pages project named `rudraroshan`, or update both files and rebuild if you later switch to a custom domain.
+2. **Domain:** `https://rudraroshan.pages.dev/` is already wired into `content/site.json` → `url` (canonical, Open Graph, JSON-LD, sitemap and robots all derive from it) and into `admin/config.yml` → `site_url` / `display_url`, and the social card shows `RUDRAROSHAN.PAGES.DEV`. The shorter `rudra.pages.dev` is already claimed by another Cloudflare account, so the Pages project is named `rudraroshan`. Keep that name, or update both files and rebuild if you later switch to a custom domain.
 3. **Set up CMS authentication** following [`docs/cms-setup.md`](docs/cms-setup.md): register the GitHub App, install it on `roshrudra/portfolio`, and add `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` and `ALLOWED_DOMAINS=rudraroshan.pages.dev` to the deployed `sveltia-cms-auth` Worker.
 4. **Rebuild and check:** `npm run build`, open the deployed site, test the theme, filters, dialogs, mobile menu, CV download, contact draft, `/admin/` sign-in and a test edit → commit → rebuild cycle. Preview the social card with a debugger such as opengraph.xyz.
 

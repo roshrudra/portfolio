@@ -19,7 +19,7 @@ The authenticator handles the OAuth code exchange so the client secret never rea
 
 Use this to try the editor on a deployed site before setting up a GitHub App.
 
-1. Make sure the site is deployed on Cloudflare Pages at `https://rudraroshan.pages.dev/` (project name `rudraroshan`, connected to `roshrudra/portfolio`).
+1. Make sure the site is deployed on Cloudflare Pages at `https://rudraroshan.pages.dev/` (project name `rudraroshan`, connected to `roshrudra/portfolio`). The shorter `rudra.pages.dev` was already claimed by another Cloudflare account.
 2. Open the deployed `/admin/` page.
 3. Select **Sign In Using Access Token**.
 4. Create a **fine-grained personal access token** limited to your portfolio repository with:
