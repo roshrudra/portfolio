@@ -2,7 +2,7 @@
 
 # Sveltia CMS configuration for Rudra Roshan's portfolio.
 #
-# Repository: roshrudra/portfolio (main branch). Production site: https://rudra.pages.dev
+# Repository: roshrudra/portfolio (main branch). Production site: https://rudraroshan.pages.dev
 # CMS sign-in uses the Sveltia CMS Authenticator Worker deployed at:
 #   https://sveltia-cms-auth.rudraroshan.workers.dev
 # See docs/cms-setup.md for the GitHub App credentials that power it.
@@ -14,8 +14,8 @@ backend:
   base_url: https://sveltia-cms-auth.rudraroshan.workers.dev
 
 app_title: Rudra Roshan — Content
-site_url: https://rudra.pages.dev
-display_url: https://rudra.pages.dev
+site_url: https://rudraroshan.pages.dev
+display_url: https://rudraroshan.pages.dev
 logo:
   src: /favicon.svg
 

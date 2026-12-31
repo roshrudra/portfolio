@@ -80,7 +80,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <text x="500" y="543" font-family="Menlo, monospace" font-size="7.8" fill="#f3ede0" fill-opacity=".45" letter-spacing="1.5">PUBLICATIONS</text>
 
   <text x="72" y="586" font-family="Menlo, monospace" font-size="8.2" fill="#f3ede0" fill-opacity=".34" letter-spacing="1.6">ASSISTANT PROFESSOR (LAW) · ASIAN LAW COLLEGE, CCSU, NOIDA</text>
-  <text x="796" y="586" text-anchor="end" font-family="Menlo, monospace" font-size="8.2" fill="#e4bb6c" letter-spacing="1.4">RUDRA.PAGES.DEV</text>
+  <text x="796" y="586" text-anchor="end" font-family="Menlo, monospace" font-size="8.2" fill="#e4bb6c" letter-spacing="1.4">RUDRAROSHAN.PAGES.DEV</text>
 
   <!-- Portrait plate -->
   <rect x="838" y="82" width="294" height="424" fill="#131d18" stroke="#f3ede0" stroke-opacity=".28" stroke-width="1"/>
