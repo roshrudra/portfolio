@@ -2371,6 +2371,10 @@ body.nav-open .menu-toggle span:last-child {
   margin-top: 18px;
 }
 
+.credentials-card .button + .button {
+  margin-top: 10px;
+}
+
 .education-list {
   margin-top: 14px;
 }

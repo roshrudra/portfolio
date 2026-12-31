@@ -505,6 +505,11 @@ collections:
               - name: resumeLabel
                 label: CV download button
                 widget: string
+              - name: resumeImageLabel
+                label: Resume with image download button
+                widget: string
+                required: false
+                hint: Second download button in the credentials card. It serves the original media/resume-with-image.pdf as-is; leave blank for “Download resume with image”.
           - name: education
             label: Academic formation
             widget: object

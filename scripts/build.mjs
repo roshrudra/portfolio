@@ -200,6 +200,10 @@ work.totalLabel = `${work.items.length} ${work.items.length === 1 ? work.itemSin
 
 experience.resumeHref = "/resume.pdf";
 experience.resumeFileName = `${site.name.trim().replace(/\s+/g, "-")}-CV.pdf`;
+experience.resumeImageHref = "/media/resume-with-image.pdf";
+experience.resumeImageFileName = `${site.name.trim().replace(/\s+/g, "-")}-Resume-with-Image.pdf`;
+experience.credentials.resumeImageLabel =
+  experience.credentials.resumeImageLabel || "Download resume with image";
 experience.roles = experience.roles.map((role) => ({
   ...role,
   current: Boolean(role.current),
