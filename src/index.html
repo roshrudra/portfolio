@@ -28,11 +28,11 @@
   <script>
     (function () {
       var root = document.documentElement;
+      /* Dark is the default for every first visit; only an explicit saved choice overrides it. */
       var theme = "dark";
       try {
         var stored = localStorage.getItem("rudra-portfolio-theme");
         if (stored === "light" || stored === "dark") theme = stored;
-        else if (window.matchMedia("(prefers-color-scheme: light)").matches) theme = "light";
       } catch (error) {}
       root.setAttribute("data-theme", theme);
       root.classList.add("js");
@@ -61,6 +61,9 @@
         <a href="#scholarship"><span>§ 03</span>Scholarship</a>
         <a href="#experience"><span>§ 04</span>Career</a>
         <a href="#contact"><span>§ 05</span>Contact</a>
+        <a class="nav-cta" href="{{experience.resumeHref}}" download="{{experience.resumeFileName}}" aria-label="Download curriculum vitae as PDF">Curriculum vitae
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
       </nav>
 
       <div class="header-actions">

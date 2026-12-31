@@ -121,10 +121,6 @@ const server = createServer(async (request, response) => {
     "X-Content-Type-Options": "nosniff"
   };
 
-  if (ext === ".pdf") {
-    headers["Content-Disposition"] = `inline; filename="${path.basename(file)}"`;
-  }
-
   response.writeHead(status, headers);
 
   if (request.method === "HEAD") {
