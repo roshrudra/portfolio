@@ -1126,9 +1126,7 @@ export const buildResumePdf = async ({ root, contentDir, distDir }) => {
     addLinkRefs(doc, page, links);
   }
 
-  doc.setTitle(
-    variant === "print" ? `${resume.header.name} — Curriculum Vitae (Print)` : `${resume.header.name} — Curriculum Vitae`
-  );
+  doc.setTitle(`${resume.header.name} — Curriculum Vitae`);
   doc.setAuthor(resume.header.name);
   doc.setSubject(`${resume.header.title} — ${resume.header.location}`);
   doc.setProducer("Rudra Roshan Portfolio build");
