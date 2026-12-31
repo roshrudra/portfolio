@@ -4,7 +4,7 @@ The portfolio ships with a Git-backed editor at `/admin/`, powered by [Sveltia C
 
 The content schema lives in [`admin/config.yml`](../admin/config.yml). The public shell lives in [`admin/index.html`](../admin/index.html).
 
-> **Current state:** the repository is live at [`roshrudra/portfolio`](https://github.com/roshrudra/portfolio) and the target domain is `https://rudra.pages.dev/`. The `base_url` in `admin/config.yml` is still the placeholder `https://sveltia-cms-auth.example.workers.dev`, so GitHub sign-in will not work on the live site until you complete the steps below. Locally, the preview's **Work with Local Repository** option works without any GitHub setup.
+> **Current state:** the repository is live at [`roshrudra/portfolio`](https://github.com/roshrudra/portfolio), the target domain is `https://rudra.pages.dev/`, and the authenticator Worker is deployed at `https://sveltia-cms-auth.rudraroshan.workers.dev` (already set as `base_url` in `admin/config.yml`). GitHub sign-in on the live site still needs the GitHub App credentials from steps 2–3 below, and the Cloudflare Pages project (`rudra`) must be connected to the repository. Locally, the preview's **Work with Local Repository** option works without any GitHub setup.
 
 ## How authentication works
 
@@ -39,11 +39,11 @@ Use the official [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-
 
 1. Open the [Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/?url=https://github.com/sveltia/sveltia-cms-auth) link.
 2. Sign in to Cloudflare if prompted.
-3. Name the worker something recognisable, such as `rudra-cms-auth`.
-4. Open the worker in the Cloudflare dashboard and copy its URL, for example:
+3. Keep the worker name `sveltia-cms-auth` (the name in the authenticator's `wrangler.toml`).
+4. The URL is then `https://sveltia-cms-auth.<your-workers-subdomain>.workers.dev`. For this account the subdomain is `rudraroshan`, so the Worker is already deployed at:
 
    ```text
-   https://rudra-cms-auth.your-subdomain.workers.dev
+   https://sveltia-cms-auth.rudraroshan.workers.dev
    ```
 
 **Wrangler route**
@@ -51,19 +51,18 @@ Use the official [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-
 ```bash
 git clone https://github.com/sveltia/sveltia-cms-auth.git
 cd sveltia-cms-auth
-npm install
 npx wrangler login
 npx wrangler deploy
 ```
 
-The worker URL is printed after deployment.
+The worker URL is printed after deployment. `admin/config.yml` already lists `https://sveltia-cms-auth.rudraroshan.workers.dev` as `base_url`.
 
 ### 2. Register a GitHub App
 
 Open GitHub → **Settings** → **Developer settings** → **GitHub Apps** → **New GitHub App**. The prefilled link below sets the name, homepage, webhook and contents permission for you (adjust the name if it is already taken):
 
 ```text
-https://github.com/settings/apps/new?name=Rudra+Roshan+Portfolio+CMS&url=https%3A%2F%2Frudra.pages.dev&webhook_active=false&contents=write
+https://github.com/settings/apps/new?name=Rudra+Roshan+Portfolio+CMS&url=https%3A%2F%2Frudra.pages.dev&webhook_active=false&contents=write&pull_requests=write
 ```
 
 Then confirm:
@@ -71,8 +70,8 @@ Then confirm:
 | Field | Value |
 | --- | --- |
 | GitHub App name | `Rudra Roshan Portfolio CMS` (or another unique name) |
-| Homepage URL | `https://rudra.pages.dev` (or your final domain) |
-| Identifying and authorizing users → Callback URL | `<worker-url>/callback` |
+| Homepage URL | `https://rudra.pages.dev` |
+| Identifying and authorizing users → Callback URL | `https://sveltia-cms-auth.rudraroshan.workers.dev/callback` |
 | Expire user authorization tokens | Checked |
 | Request user authorization (OAuth) during installation | Unchecked |
 | Webhook → Active | Unchecked |
@@ -95,7 +94,7 @@ Create the app, then:
 
 ### 3. Configure the Worker
 
-In Cloudflare, open the `rudra-cms-auth` worker → **Settings** → **Runtime variables and secrets**, and add:
+In Cloudflare, open the `sveltia-cms-auth` worker → **Settings** → **Runtime variables and secrets**, and add (or run `npx wrangler secret put GITHUB_CLIENT_SECRET` and add the two plain-text variables):
 
 | Variable | Value | Secret? |
 | --- | --- | --- |
@@ -114,12 +113,12 @@ Edit `admin/config.yml`:
 ```yaml
 backend:
   name: github
-  repo: roshrudra/portfolio                              # your owner/repository
+  repo: roshrudra/portfolio
   branch: main
-  base_url: https://rudra-cms-auth.your-subdomain.workers.dev
+  base_url: https://sveltia-cms-auth.rudraroshan.workers.dev
 ```
 
-Use the Worker URL exactly, with no trailing slash. Also update `site_url` and `display_url` in the same file if your final domain differs from `https://rudra.pages.dev`. Commit and push.
+This is already set in `admin/config.yml`. Use the Worker URL exactly, with no trailing slash. `site_url` and `display_url` are already set to `https://rudra.pages.dev`.
 
 ### 5. Sign in and verify
 
@@ -161,14 +160,14 @@ Open `http://localhost:8125/admin/` while `npm run preview` is running.
 
 - **Work with Local Repository:** on localhost, Sveltia shows this option. In Chromium-based browsers (Chrome, Edge, Brave, Arc) you can grant access to the project root folder and edit the JSON files directly. Run `npm run build` afterwards. This needs no GitHub setup.
 - **GitHub sign-in from localhost:** if `ALLOWED_DOMAINS` contains only `rudra.pages.dev`, GitHub sign-in from `localhost` is rejected. To test OAuth locally, temporarily add `localhost` to `ALLOWED_DOMAINS` (and redeploy the Worker), and make sure the GitHub App callback points at your Worker.
-- **Before the Worker exists:** GitHub sign-in cannot work until the site is deployed and `backend.base_url` points at a real Worker. Use local repository mode in the meantime.
+- **Before the GitHub App credentials are set:** the Worker is deployed and `backend.base_url` is configured, but sign-in still fails until `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` are set on the Worker and the app is installed on `roshrudra/portfolio`. Use local repository mode in the meantime.
 
 ## Troubleshooting
 
 | Symptom | Likely cause |
 | --- | --- |
 | Admin shows *Opening the content editor…* forever | The Sveltia CDN script could not load (offline, blocked CDN or content blocker). Check the browser console/network tab. |
-| Sign-in reports a configuration or network error | `base_url` still points at the placeholder `sveltia-cms-auth.example.workers.dev`, has a typo, or has a trailing slash. |
+| Sign-in reports a configuration or network error | `base_url` does not match the deployed Worker URL, has a typo, or has a trailing slash. It should be exactly `https://sveltia-cms-auth.rudraroshan.workers.dev`. |
 | `redirect_uri_mismatch` | The GitHub App callback URL is not exactly `<worker-url>/callback`. |
 | Worker returns `Not Found` | `base_url` points at the wrong Worker, or includes a trailing slash. |
 | Worker refuses the request | The site's hostname is missing from `ALLOWED_DOMAINS`, or `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` are missing/wrong in the Worker settings. |

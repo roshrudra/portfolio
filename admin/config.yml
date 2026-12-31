@@ -3,14 +3,15 @@
 # Sveltia CMS configuration for Rudra Roshan's portfolio.
 #
 # Repository: roshrudra/portfolio (main branch). Production site: https://rudra.pages.dev
-# BEFORE GOING LIVE, replace base_url with your deployed Sveltia CMS authenticator Worker URL.
-# See docs/cms-setup.md for the step-by-step OAuth setup.
+# CMS sign-in uses the Sveltia CMS Authenticator Worker deployed at:
+#   https://sveltia-cms-auth.rudraroshan.workers.dev
+# See docs/cms-setup.md for the GitHub App credentials that power it.
 
 backend:
   name: github
   repo: roshrudra/portfolio
   branch: main
-  base_url: https://sveltia-cms-auth.example.workers.dev # PLACEHOLDER — your Worker URL
+  base_url: https://sveltia-cms-auth.rudraroshan.workers.dev
 
 app_title: Rudra Roshan — Content
 site_url: https://rudra.pages.dev
