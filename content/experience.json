@@ -1,0 +1,208 @@
+{
+  "heading": "A record of teaching,",
+  "headingAccent": "practice and service.",
+  "intro": "From the courtroom and the ministry to the classroom and the moot court committee — each role has added a layer to how I teach, research and serve.",
+  "roles": [
+    {
+      "current": true,
+      "title": "Assistant Professor (Law)",
+      "company": "Asian Law College, CCSU",
+      "companyNote": "Noida",
+      "date": "Present",
+      "summary": "Teaching law while coordinating the Moot Court Committee and R&D Cell, mentoring student advocates and helping shape the college's research culture.",
+      "highlights": [
+        "**Faculty Coordinator**, Moot Court Committee & R&D Cell (ALC).",
+        "Mentor and judge at national moot courts, mock trials and memorial evaluations.",
+        "Member of the **Editorial Board**, Avalon Journal of Law.",
+        "Conducted the Intra Moot Court Competition (Jan 2026) and Drug Awareness & Wellness Navigation workshop with the Pro Bono Club (Jan 2026)."
+      ],
+      "skills": [
+        "Constitutional law",
+        "Criminal law",
+        "Moot court mentoring",
+        "Research coordination"
+      ]
+    },
+    {
+      "current": false,
+      "title": "Assistant Professor (Law)",
+      "company": "Bihar Institute of Law",
+      "companyNote": "Patna",
+      "date": "Since 10 Aug 2024 · 1 year",
+      "summary": "A full-time faculty appointment in Patna, teaching law and serving on the institute's Moot Court Committee.",
+      "highlights": [
+        "Full-time Assistant Professor (Law) from **10 August 2024**.",
+        "Member, **Moot Court Committee**, Bihar Institute of Law (2025)."
+      ],
+      "skills": []
+    },
+    {
+      "current": false,
+      "title": "Law Tutor",
+      "company": "Legal Om Judiciary Classes",
+      "companyNote": "Indore, India",
+      "date": "Nov 2022 — Jul 2023",
+      "summary": "Guided judiciary aspirants through legal reasoning and exam preparation, translating doctrine into clear, exam-ready frameworks.",
+      "highlights": [
+        "Tutored students preparing for judicial services examinations."
+      ],
+      "skills": []
+    },
+    {
+      "current": false,
+      "title": "Legal Internships",
+      "company": "Ministry of Labour & Employment · Law Brief · High Court of Patna · Supreme Court of India",
+      "companyNote": "",
+      "date": "2017 — 2019",
+      "summary": "Four early internships across government, legal publishing and litigation — in New Delhi, Patna and the Supreme Court.",
+      "highlights": [
+        "**Ministry of Labour & Employment**, New Delhi — 2019.",
+        "**Law Brief** (online) — 2018.",
+        "**Adv. Rajeev Kumar**, High Court of Patna — 2017.",
+        "**Sr. Adv. K.P. Sunder Rao**, Supreme Court of India — 2017."
+      ],
+      "skills": []
+    }
+  ],
+  "credentials": {
+    "label": "Signals / 04",
+    "title": "Bar, honours & appointments",
+    "items": [
+      {
+        "type": "Enrolled",
+        "text": "Advocate, Bar Council of Delhi"
+      },
+      {
+        "type": "Qualified",
+        "text": "UGC-NET (Law) — 97.2 percentile"
+      },
+      {
+        "type": "Selected",
+        "text": "Court Clerk-cum-Research Assistant, Supreme Court of India (2021 vacancy)"
+      },
+      {
+        "type": "Editor",
+        "text": "Avalon Journal of Law"
+      },
+      {
+        "type": "Doctoral",
+        "text": "Ph.D. in Law, Amity University, Raipur — coursework 8.0 CGPA"
+      }
+    ],
+    "resumeLabel": "Download curriculum vitae"
+  },
+  "education": {
+    "label": "Formation / 05",
+    "title": "Academic formation",
+    "items": [
+      {
+        "degree": "Ph.D. in Law",
+        "institution": "Amity University, Raipur",
+        "detail": "Ongoing · 8.0 CGPA (coursework)"
+      },
+      {
+        "degree": "LL.M. (One-year course)",
+        "institution": "Amity University, Raipur",
+        "detail": "7.21 CGPA"
+      },
+      {
+        "degree": "B.A. LL.B. (Hons.) — five-year",
+        "institution": "New Law College (BVDU), Pune",
+        "detail": "9.18 SGPA"
+      },
+      {
+        "degree": "Class XII (CBSE)",
+        "institution": "Bharti Public School, Delhi",
+        "detail": "84.2%"
+      },
+      {
+        "degree": "Class X (CBSE)",
+        "institution": "Ishan International Public School, Patna",
+        "detail": "8/10 CGPA"
+      }
+    ]
+  },
+  "record": {
+    "label": "Appendix / The fuller record",
+    "heading": "Beyond the headings.",
+    "intro": "Adjudications, papers, workshops, distinctions and certifications — the day-to-day record of an academic life.",
+    "groups": [
+      {
+        "title": "Adjudications & honours",
+        "items": [
+          "Adjudged the **Lex Tech Challenge 2026** on AI in Legal Education, IILM University, Greater Noida (25 Aug 2026).",
+          "Judge, **1st All India Mock Trial Competition**, IILM University (2026).",
+          "Evaluated memorials at the **1st NMIMS Bengaluru National Moot Court Competition** (2026).",
+          "Judge, **3rd All India IILM Moot Court Competition** (2026).",
+          "Judge, **4th Deo Mangal Memorial National Moot Court Competition**, Gopal Narayan Singh University (2026).",
+          "Judge, **Judex 3.0 — Surana & Surana National Human Rights Law Moot** (2025), Preliminary Round 2.",
+          "Judge, **Lex Explore 1st National Moot** (2022).",
+          "Judge, **1st Deo Mangal Memorial National Moot** (2022)."
+        ]
+      },
+      {
+        "title": "Moot court distinctions",
+        "items": [
+          "**2nd Best Advocate**, Govindan Nambiar All India Moot (2019).",
+          "**2nd Law Guru Moot** (2019).",
+          "**3rd Runners-Up**, 1st Law Guru National Moot (2018).",
+          "**3rd Consolation**, Lex Assisto E-Memo (2018).",
+          "**P.B. Sawant National Moot** (2017)."
+        ]
+      },
+      {
+        "title": "Conferences & FDPs",
+        "items": [
+          "Paper presentation, **5th ALCICON International Conference on Technology, Law & Sustainability** (Dec 2026).",
+          "FDP, **Bridging Law & Social Sciences**, Pro Bono India / Dr. D.Y. Patil Law College (Mar–Apr 2026).",
+          "FDP, **Interdisciplinary Research & Innovation**, GNIOT (Mar 2026).",
+          "FDP, **Energy Engineering & Green Energy**, ATAL/AICTE (Oct 2025 & Jan 2026).",
+          "Paper presentation, **Digital Rights Management** (Nov 2025).",
+          "Paper presentation, **Cyber Laws Seminar** (2018).",
+          "Paper presentation, **Cruelty Laws in India** (2017)."
+        ]
+      },
+      {
+        "title": "Workshops & seminars",
+        "items": [
+          "Conducted the **Intra Moot Court Competition**, Asian Law College (Jan 2026).",
+          "Conducted **Drug Awareness & Wellness Navigation**, Pro Bono Club (Jan 2026).",
+          "**SCC Online Training** (Dec 2025).",
+          "**Building Resilience & Managing Stress**, ICPS (Sep 2025).",
+          "**Consumer Awareness** (Jan 2026).",
+          "**Global Inclusion Summit** (Nov–Dec 2025).",
+          "**Financial Frauds in the Digital Era** (Nov 2025).",
+          "**Geographical Indications** (Oct 2025)."
+        ]
+      },
+      {
+        "title": "Participation & service",
+        "items": [
+          "**4th Rank**, Client Counseling (2016); **Family Legal Aid Centre** (2016).",
+          "**Manupatra** (2017); **Elocution & MUN** (2017).",
+          "**3rd GNLU Essay** (2018); **NLUOLJ Vol. 5** (2018); **Our Legal World Essay** (2019).",
+          "Faculty Coordinator, **Moot Court Committee & R&D Cell**, Asian Law College.",
+          "Member, **Expert Opinion Panel**, ClassMax.",
+          "Editorial Board, **Avalon Journal of Law**.",
+          "Moot Court Committee, **Bihar Institute of Law** (2025).",
+          "Moot Court Society, **NLC, BVDU** (2017–18); **LEAF** (2018–19)."
+        ]
+      },
+      {
+        "title": "Certifications",
+        "items": [
+          "**Diploma in ADR Systems** — NLC, BVDU (Dec 2020).",
+          "**Diploma in Anti-Corruption Laws** — NLC, BVDU (Jun 2019).",
+          "**DL-101E Intellectual Property** — WIPO (May–Jul 2018).",
+          "**Right to Information** — LawSikho / iPleaders (Jun–Jul 2018).",
+          "**First Information Report (FIR)** — LawSikho / iPleaders (Jun–Jul 2018).",
+          "**Liabilities under Tort** — The Law Learners (Jul 2018).",
+          "**Legality of Contracts in India** — The Law Learners (Jul 2018).",
+          "**Enforcement of Fundamental Rights** — The Law Learners (Jul 2018).",
+          "**Legal Provision for Protection of Women** — The Law Learners (Jul 2018)."
+        ]
+      }
+    ]
+  },
+  "note": "The best legal education does not replace a student's judgement with the teacher's. It gives the student better *questions*."
+}

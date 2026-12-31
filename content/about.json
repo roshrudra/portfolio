@@ -1,0 +1,72 @@
+{
+  "heading": "A teacher first.",
+  "headingAccent": "A scholar by conviction.",
+  "intro": "My work begins in the classroom and travels through doctrine, policy and practice — wherever a legal question still lacks a clear answer.",
+  "story": [
+    "My work begins with a simple conviction: law is learned best when students are asked to reason, not merely to remember. As an Assistant Professor of Law, Ph.D. Scholar and Advocate enrolled with the **Bar Council of Delhi**, I work where constitutional doctrine, criminal justice and technology governance meet.",
+    "I teach at **Asian Law College, CCSU, Noida**, and have served as a full-time faculty member at the **Bihar Institute of Law, Patna** since August 2024. I coordinate the Moot Court Committee and R&D Cell at ALC, mentor student teams, and adjudicate national moot courts and mock trials.",
+    "My writing includes two ISBN-registered books, peer-reviewed research papers, articles and a case comment. I qualified UGC-NET with **97.2 percentile** and was selected as Court Clerk-cum-Research Assistant at the Supreme Court of India (2021 vacancy). I bring the discipline of practice into the classroom — and the questions of the classroom into my research."
+  ],
+  "quote": "A legal education should not hand over conclusions. It should teach a student to *interrogate* them.",
+  "profile": {
+    "label": "Profile / 001",
+    "facts": [
+      {
+        "label": "Role",
+        "value": "Assistant Professor (Law)"
+      },
+      {
+        "label": "Institution",
+        "value": "Asian Law College, CCSU, Noida"
+      },
+      {
+        "label": "Also taught at",
+        "value": "Bihar Institute of Law, Patna",
+        "note": "(since Aug 2024)"
+      },
+      {
+        "label": "Enrolment",
+        "value": "Advocate, Bar Council of Delhi"
+      },
+      {
+        "label": "Doctoral study",
+        "value": "Ph.D. in Law, Amity University, Raipur",
+        "note": "(ongoing)"
+      },
+      {
+        "label": "UGC-NET",
+        "value": "Qualified · 97.2 percentile"
+      },
+      {
+        "label": "Based in",
+        "value": "New Delhi, India"
+      },
+      {
+        "label": "Off the desk",
+        "value": "Current affairs, new ideas, music"
+      }
+    ],
+    "linkLabel": "Begin a conversation"
+  },
+  "operatingModel": {
+    "label": "Method / teaching · research · service",
+    "steps": [
+      {
+        "title": "Teach from the provision.",
+        "text": "Begin with the text, the doctrine and the disagreement it has produced — not a simplified summary."
+      },
+      {
+        "title": "Research the open question.",
+        "text": "Follow the point where precedent, policy and principle stop giving easy answers."
+      },
+      {
+        "title": "Write for the classroom and the file.",
+        "text": "Make the argument clear enough for a student, rigorous enough for a journal, useful enough for practice."
+      },
+      {
+        "title": "Serve the institution.",
+        "text": "Mentor moot teams, review research, edit journals and help build the academic culture around the work."
+      }
+    ]
+  }
+}

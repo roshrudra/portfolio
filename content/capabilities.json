@@ -1,0 +1,67 @@
+{
+  "heading": "A legal mind trained across",
+  "headingAccent": "doctrine and consequence.",
+  "intro": "Teaching and research strengths drawn from doctoral study, legal practice and a sustained engagement with moot court advocacy.",
+  "items": [
+    {
+      "tag": "Core discipline",
+      "title": "Constitutional & Human Rights Law",
+      "description": "The text of the Constitution, its structure and interpretive traditions — and the human rights questions that test them in the classroom and in court.",
+      "skills": [
+        "Constitutional interpretation",
+        "Fundamental rights",
+        "Human rights law",
+        "Article 368",
+        "Judicial review"
+      ]
+    },
+    {
+      "tag": "Teaching & research",
+      "title": "Criminal Law & Procedure",
+      "description": "Criminal justice as a system of rules, safeguards and consequences — from procedural fairness to negotiated justice and the future of evidence.",
+      "skills": [
+        "Criminal law",
+        "Criminal procedure",
+        "Plea bargaining",
+        "Procedural safeguards",
+        "Cyber crime"
+      ]
+    },
+    {
+      "tag": "Doctoral interest",
+      "title": "Technology, AI & Digital Governance",
+      "description": "How public administration, crime and justice are being remade by digital systems — and whether the law's existing categories are adequate to the change.",
+      "skills": [
+        "Digital governance",
+        "Electronic administration",
+        "AI & legal education",
+        "Cyber laws",
+        "Technology & criminal justice"
+      ]
+    },
+    {
+      "tag": "Practice & dispute resolution",
+      "title": "IPR, ADR & Anti-Corruption Law",
+      "description": "The frameworks that govern creative work, commercial disputes and public integrity — carried into teaching, research and academic guidance.",
+      "skills": [
+        "Intellectual property",
+        "Alternate dispute resolution",
+        "Anti-corruption law",
+        "Right to information",
+        "Contracts & torts"
+      ]
+    }
+  ],
+  "certification": {
+    "label": "Doctoral track",
+    "title": "Ph.D. in Law — Amity University, Raipur",
+    "status": "In progress",
+    "description": "Coursework completed with **8.0 CGPA**. Doctoral research in law, alongside teaching in constitutional law, criminal justice and technology governance.",
+    "skills": [
+      "Legal research & writing",
+      "Moot court mentoring",
+      "SCC Online",
+      "Public speaking"
+    ]
+  }
+}

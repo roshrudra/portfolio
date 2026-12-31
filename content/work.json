@@ -1,0 +1,356 @@
+{
+  "heading": "Written to be cited,",
+  "headingAccent": "not merely counted.",
+  "intro": "Books, journal papers and commentary — each one an attempt to make a legal question clearer, and to leave the reader with a better argument than the one they arrived with.",
+  "filterLabels": {
+    "all": "All scholarship",
+    "books": "Books",
+    "papers": "Journal papers",
+    "commentary": "Commentary"
+  },
+  "itemSingular": "work",
+  "itemPlural": "works",
+  "items": [
+    {
+      "kicker": "Co-authored book / Constitutional law",
+      "title": "The Constitution of India: Structure, Principles and Interpretation",
+      "subtitle": "How the constitutional text is built — and how it is read",
+      "outcome": "ISBN 978-81-182142-9-8",
+      "metaLeft": "NexJuris Publications",
+      "metaRight": "Co-authored book",
+      "filters": [
+        "books"
+      ],
+      "dialog": {
+        "eyebrow": "Constitutional law / Co-authored book",
+        "summary": "A co-authored study of the architecture of the Indian Constitution — its structure, animating principles and the interpretive practices through which it is applied.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Co-authored book"
+          },
+          {
+            "label": "Publisher",
+            "value": "NexJuris Publications"
+          },
+          {
+            "label": "Identifier",
+            "value": "ISBN 978-81-182142-9-8"
+          },
+          {
+            "label": "Format",
+            "value": "Print"
+          }
+        ],
+        "situation": "Constitutional texts are often taught as a list of provisions. A serious account has to explain how those provisions fit together, what principles hold the structure in place, and how courts and scholars have read it over time.",
+        "changes": [
+          "Examines the structure of the Constitution and the relationship between its parts.",
+          "Traces the principles that inform constitutional interpretation.",
+          "Brings doctrine and interpretive method together in a form useful to students and researchers."
+        ],
+        "outcome": "A compact academic treatment of the Indian Constitution that connects its architecture to the craft of reading it.",
+        "footer": "Co-authored book · NexJuris Publications",
+        "ctaLabel": "Discuss this book"
+      }
+    },
+    {
+      "kicker": "Edited book / Technology & criminal justice",
+      "title": "Technology, Crime and Criminal Justice: Contemporary Challenges & Future of Justice",
+      "subtitle": "How technology is reshaping crime, evidence and the justice system",
+      "outcome": "ISBN 978-81-184161-8-0",
+      "metaLeft": "NexJuris Publications",
+      "metaRight": "Edited volume",
+      "filters": [
+        "books"
+      ],
+      "dialog": {
+        "eyebrow": "Technology / Crime / Criminal justice",
+        "summary": "An edited volume on the pressures digital technology places on criminal law, criminal procedure and the institutions of justice.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Edited book"
+          },
+          {
+            "label": "Publisher",
+            "value": "NexJuris Publications"
+          },
+          {
+            "label": "Identifier",
+            "value": "ISBN 978-81-184161-8-0"
+          },
+          {
+            "label": "Format",
+            "value": "Print"
+          }
+        ],
+        "situation": "Digital tools and data change what crime looks like, how it is investigated and how guilt is proved. The criminal justice system's categories and safeguards were largely built for an earlier world.",
+        "changes": [
+          "Brings together contemporary writing on technology, crime and criminal justice.",
+          "Examines the challenges that new technologies pose to existing legal frameworks.",
+          "Directs attention to the future of justice: what must adapt, and what must remain protected."
+        ],
+        "outcome": "A collection that treats technology not as a side issue for criminal law, but as a structural challenge to how justice is imagined and delivered.",
+        "footer": "Edited volume · NexJuris Publications",
+        "ctaLabel": "Discuss this volume"
+      }
+    },
+    {
+      "kicker": "Journal paper / Criminal procedure",
+      "title": "Negotiated Justice in Criminal Law: Plea Bargaining and Procedural Safeguards",
+      "subtitle": "Can efficiency be reconciled with procedural protection?",
+      "outcome": "IJRSI · Vol. 13(5) · May 2026",
+      "metaLeft": "IJRSI",
+      "metaRight": "May 2026",
+      "filters": [
+        "papers"
+      ],
+      "dialog": {
+        "eyebrow": "Criminal procedure / Negotiated justice",
+        "summary": "An examination of plea bargaining as a form of negotiated justice — and the procedural safeguards that must accompany it.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Research paper"
+          },
+          {
+            "label": "Journal",
+            "value": "IJRSI, Vol. 13(5)"
+          },
+          {
+            "label": "Published",
+            "value": "May 2026"
+          },
+          {
+            "label": "DOI",
+            "value": "10.51244/IJRSI.2026.1305000059",
+            "url": "https://doi.org/10.51244/IJRSI.2026.1305000059"
+          }
+        ],
+        "situation": "Plea bargaining promises speed and certainty in a system burdened by delay. But a negotiated outcome is only just if it remains voluntary, informed and bounded by procedure.",
+        "changes": [
+          "Analyses plea bargaining within the framework of criminal procedure.",
+          "Identifies the risks that negotiated outcomes create for fair trial guarantees.",
+          "Argues for procedural safeguards that protect the accused without abandoning the efficiency case."
+        ],
+        "outcome": "A procedural-safeguard approach to negotiated justice: efficiency is treated as legitimate only when the rights of the accused remain legible and enforceable.",
+        "footer": "IJRSI · Vol. 13(5), May 2026",
+        "ctaLabel": "Discuss this paper"
+      }
+    },
+    {
+      "kicker": "Journal paper / Technology & governance",
+      "title": "Digital Governance and Electronic Administration in Contemporary India",
+      "subtitle": "Electronic administration and the public-law questions it raises",
+      "outcome": "Accent Journal · Vol. 11(05) · May 2026",
+      "metaLeft": "Accent Journal",
+      "metaRight": "May 2026",
+      "filters": [
+        "papers"
+      ],
+      "dialog": {
+        "eyebrow": "Technology / Public administration",
+        "summary": "A study of the shift towards electronic administration in India and the governance questions it opens up.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Research paper"
+          },
+          {
+            "label": "Journal",
+            "value": "Accent Journal, Vol. 11(05)"
+          },
+          {
+            "label": "Published",
+            "value": "May 2026"
+          },
+          {
+            "label": "Focus",
+            "value": "Digital governance"
+          }
+        ],
+        "situation": "Governments increasingly deliver services, records and decisions through digital systems. That shift promises transparency and speed, but it also raises questions about access, accountability and the rule of law.",
+        "changes": [
+          "Maps the move from paper-based to electronic administration in contemporary India.",
+          "Examines the implications for transparency, accessibility and official accountability.",
+          "Situates digital governance within the broader framework of constitutional governance."
+        ],
+        "outcome": "An account of electronic administration as a question of public law — not merely a question of technology or administrative convenience.",
+        "footer": "Accent Journal · Vol. 11(05), May 2026",
+        "ctaLabel": "Discuss this paper"
+      }
+    },
+    {
+      "kicker": "Journal paper / Rights & recognition",
+      "title": "Same Sex Marriage and the Law: Rights, Recognition and Legal Battles",
+      "subtitle": "Equality, dignity and the legal contest over marriage",
+      "outcome": "IJLLR · Vol. VII, Issue II · ISSN 2582-8878",
+      "metaLeft": "IJLLR",
+      "metaRight": "Vol. VII · Issue II",
+      "filters": [
+        "papers"
+      ],
+      "dialog": {
+        "eyebrow": "Constitutional rights / Recognition",
+        "summary": "An examination of the legal contest over same-sex marriage in India through the ideas of rights, recognition and equality.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Research paper"
+          },
+          {
+            "label": "Journal",
+            "value": "IJLLR, Vol. VII, Issue II"
+          },
+          {
+            "label": "Identifier",
+            "value": "ISSN 2582-8878"
+          },
+          {
+            "label": "Focus",
+            "value": "Rights and recognition"
+          }
+        ],
+        "situation": "The question of same-sex marriage places constitutional guarantees of equality and dignity in direct conversation with statutory frameworks built on different assumptions.",
+        "changes": [
+          "Traces the legal battles around same-sex marriage and their constitutional stakes.",
+          "Examines the relationship between rights, social recognition and legal status.",
+          "Explains the doctrinal tensions that shape the debate."
+        ],
+        "outcome": "A clear account of why the issue is about more than marriage — and why the reasoning matters for the constitutional promise of equal citizenship.",
+        "footer": "IJLLR · Vol. VII, Issue II",
+        "ctaLabel": "Discuss this paper"
+      }
+    },
+    {
+      "kicker": "Article / Constitution & religion",
+      "title": "Religious Constitution or Constitutional Religion?",
+      "subtitle": "Reading the relationship between faith and the constitutional order",
+      "outcome": "Journal of the Dept. of Legal Studies · 2020",
+      "metaLeft": "J. Dept. of Legal Studies",
+      "metaRight": "2020",
+      "filters": [
+        "commentary"
+      ],
+      "dialog": {
+        "eyebrow": "Constitutional law / Religion",
+        "summary": "An article that turns over the relationship between religion and the Constitution by reversing the usual question.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Article"
+          },
+          {
+            "label": "Journal",
+            "value": "Journal of the Department of Legal Studies"
+          },
+          {
+            "label": "Published",
+            "value": "2020"
+          },
+          {
+            "label": "Identifier",
+            "value": "ISSN 2395-5481, p. 265"
+          }
+        ],
+        "situation": "Is the Indian Constitution religious in its commitments, or does it create a secular order within which religion is constitutionally protected? The title frames two ways of asking that question.",
+        "changes": [
+          "Interrogates the phrase 'religious constitution' as a description of India's constitutional order.",
+          "Examines the constitutional treatment of religion and the limits of the state's engagement with it.",
+          "Invites a more careful reading of what secularism means in the Indian context."
+        ],
+        "outcome": "A short, argumentative intervention that asks readers to notice the difference between a constitution shaped by religion and a constitutional order that defines the place of religion.",
+        "footer": "Journal of the Dept. of Legal Studies · 2020",
+        "ctaLabel": "Discuss this article"
+      }
+    },
+    {
+      "kicker": "Article / Constitutional amendment",
+      "title": "Article 368: Boon or Bane",
+      "subtitle": "The amending power and the limits of constitutional change",
+      "outcome": "Jus Dicere · 2018",
+      "metaLeft": "Jus Dicere",
+      "metaRight": "2018",
+      "filters": [
+        "commentary"
+      ],
+      "dialog": {
+        "eyebrow": "Constitutional law / Amendment",
+        "summary": "An examination of Article 368 and the tension at the heart of the amending power: a Constitution that can change, but not without limits.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Article"
+          },
+          {
+            "label": "Publication",
+            "value": "Jus Dicere"
+          },
+          {
+            "label": "Year",
+            "value": "2018"
+          },
+          {
+            "label": "Read",
+            "value": "jusdicere.in",
+            "url": "https://jusdicere.in/article-368-boon-or-bane-6/"
+          }
+        ],
+        "situation": "Article 368 gives Parliament the power to amend the Constitution. The question is how far that power should go when an amendment touches the Constitution's basic structure.",
+        "changes": [
+          "Reads Article 368 as both an enabling and a limiting provision.",
+          "Examines the case for treating the amending power as a boon for constitutional adaptation.",
+          "Sets out the risks that make constitutional limits on amendment necessary."
+        ],
+        "outcome": "A balanced treatment of the amending power that shows why the answer to 'boon or bane' depends on the limits built around it.",
+        "footer": "Jus Dicere · 2018",
+        "ctaLabel": "Discuss this article"
+      }
+    },
+    {
+      "kicker": "Case comment / Human rights",
+      "title": "Mr. X versus Hospital Z",
+      "subtitle": "A case comment in the NLUO Human Rights Law Journal",
+      "outcome": "NLUO Human Rights Law Journal · Vol. III · July 2018",
+      "metaLeft": "NLUO HR Law Journal",
+      "metaRight": "July 2018",
+      "filters": [
+        "commentary"
+      ],
+      "dialog": {
+        "eyebrow": "Human rights / Case comment",
+        "summary": "A case comment on Mr. X versus Hospital Z, published in the NLUO Human Rights Law Journal.",
+        "facts": [
+          {
+            "label": "Type",
+            "value": "Case comment"
+          },
+          {
+            "label": "Journal",
+            "value": "NLUO Human Rights Law Journal, Vol. III"
+          },
+          {
+            "label": "Published",
+            "value": "July 2018"
+          },
+          {
+            "label": "Focus",
+            "value": "Human rights law"
+          }
+        ],
+        "situation": "A case note takes a judicial decision seriously on its own terms — its facts, its reasoning and its consequences for the rights at stake.",
+        "changes": [
+          "Sets out the decision and the facts material to the court's reasoning.",
+          "Situates the holding within the vocabulary of human rights law.",
+          "Offers a critical reading of the judgment's implications."
+        ],
+        "outcome": "A concise case comment that places the decision in the wider framework of human rights law.",
+        "footer": "NLUO Human Rights Law Journal · Vol. III, July 2018",
+        "ctaLabel": "Discuss this comment"
+      }
+    }
+  ],
+  "emptyText": "No scholarship in this category yet.",
+  "emptyAction": "Show all scholarship",
+  "note": "Books, journal papers and commentary as recorded in the academic CV. Publication details are reproduced there."
+}

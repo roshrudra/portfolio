@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — {{site.name}}</title>
+  <meta name="description" content="This page could not be found. Return to {{site.name}}'s academic portfolio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d1411">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = "dark";
+      try {
+        var stored = localStorage.getItem("rudra-portfolio-theme");
+        if (stored === "light" || stored === "dark") theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: light)").matches) theme = "light";
+      } catch (error) {}
+      root.setAttribute("data-theme", theme);
+      root.classList.add("js");
+    })();
+  </script>
+  <link rel="preload" href="/assets/fonts/web/fraunces-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/web/fraunces-italic-300-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="error-page">
+    <div class="error-inner">
+      <a class="brand" href="/" aria-label="{{site.name}} — home">
+        <span class="brand-mark" aria-hidden="true">{{site.monogram}}</span>
+        <span class="brand-text">{{site.name}}<small>{{site.brandSubline}}</small></span>
+      </a>
+
+      <p class="error-code" style="margin-top: 34px"><span class="signal-dot" aria-hidden="true"></span>&nbsp; Error / 404</p>
+      <h1>This citation doesn't <span>resolve.</span></h1>
+      <p>The page may have moved, or the link may be incomplete. Return to the portfolio — or write, and I'll point you to the right source.</p>
+      <div class="hero-actions">
+        <a class="button" href="/">Back to the portfolio
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="button button--ghost" href="/#contact">Write a note</a>
+      </div>
+      <p class="error-note">HTTP 404 — page not found · {{site.url}}</p>
+    </div>
+  </main>
+</body>
+</html>

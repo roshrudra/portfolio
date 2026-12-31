@@ -1,0 +1,22 @@
+{
+  "name": "Rudra Roshan",
+  "monogram": "RR",
+  "brandSubline": "Law · Teaching · Research",
+  "url": "https://rudra.pages.dev/",
+  "email": "rosh.rudra@gmail.com",
+  "phone": "+91-8999030810",
+  "location": "New Delhi, India",
+  "locationShort": "New Delhi, IN",
+  "coordinates": "28.6139° N / 77.2090° E",
+  "timezone": "IST",
+  "github": "https://github.com/roshrudra",
+  "seo": {
+    "title": "Rudra Roshan — Law Professor, Ph.D. Scholar & Advocate",
+    "description": "Rudra Roshan is an Assistant Professor of Law, Ph.D. Scholar and Bar Council of Delhi advocate, teaching and writing on constitutional law, criminal justice and technology governance.",
+    "ogTitle": "Rudra Roshan — Law, taught with conscience",
+    "ogDescription": "Assistant Professor of Law, Ph.D. Scholar and Advocate. Teaching and researching constitutional law, criminal justice and technology governance.",
+    "ogImage": "/media/og-image.jpg",
+    "ogImageAlt": "Rudra Roshan — Assistant Professor of Law, Ph.D. Scholar and Advocate",
+    "locale": "en_IN"
+  }
+}

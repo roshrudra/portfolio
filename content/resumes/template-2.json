@@ -1,0 +1,205 @@
+{
+  "templateName": "Chambers — Forest Ink",
+  "activeTemplate": false,
+  "header": {
+    "name": "Rudra Roshan",
+    "title": "Assistant Professor (Law) | Ph.D. Scholar",
+    "phone": "+91-8999030810",
+    "location": "New Delhi, India",
+    "email": "rosh.rudra@gmail.com",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "portfolioUrl": "",
+    "showLinkUrls": true
+  },
+  "theme": {
+    "preset": "forest-ink",
+    "sidebarColor": "#E2EBE4",
+    "headingColor": "#1F4D3A",
+    "nameFont": "serif",
+    "headingFont": "serif",
+    "bodyFont": "carlito",
+    "nameSize": 34,
+    "titleSize": 10.5,
+    "headingSize": 10.5,
+    "bodySize": 9.6,
+    "detailSize": 8.8
+  },
+  "labels": {
+    "education": "EDUCATION",
+    "technicalSkills": "LEGAL EXPERTISE",
+    "achievements": "BAR & HONOURS",
+    "certifications": "CERTIFICATIONS",
+    "summary": "ACADEMIC PROFILE",
+    "highlights": "PROFILE HIGHLIGHTS",
+    "experience": "TEACHING & EXPERIENCE"
+  },
+  "education": [
+    {
+      "heading": "Ph.D. in Law",
+      "institution": "Amity University, Raipur",
+      "detail": "Ongoing · 8.0 CGPA (coursework)"
+    },
+    {
+      "heading": "LL.M. (One-year course)",
+      "institution": "Amity University, Raipur",
+      "detail": "7.21 CGPA"
+    },
+    {
+      "heading": "B.A. LL.B. (Hons.)",
+      "institution": "New Law College (BVDU), Pune",
+      "detail": "Five-year course · 9.18 SGPA"
+    },
+    {
+      "heading": "Class XII (CBSE)",
+      "institution": "Bharti Public School, Delhi",
+      "detail": "84.2%"
+    },
+    {
+      "heading": "Class X (CBSE)",
+      "institution": "Ishan International Public School, Patna",
+      "detail": "8/10 CGPA"
+    }
+  ],
+  "technicalSkills": [
+    "Constitutional & Human Rights Law",
+    "Criminal Law & Procedure",
+    "Technology, AI & Digital Governance",
+    "Intellectual Property Rights",
+    "Alternate Dispute Resolution",
+    "Anti-Corruption Laws",
+    "Moot Court Mentoring & Judging",
+    "Legal Research & Writing"
+  ],
+  "summary": "Assistant Professor of Law, Ph.D. Scholar and Advocate enrolled with the Bar Council of Delhi, working at the intersection of constitutional law, criminal justice and technology governance. Author and editor of two ISBN-registered books, with peer-reviewed research, national moot court adjudication and a sustained record of teaching, editorial and research service.",
+  "highlights": [
+    "**UGC-NET qualified with 97.2 percentile**; selected as Court Clerk-cum-Research Assistant at the Supreme Court of India (2021 vacancy).",
+    "Author and editor of **two ISBN-registered books** on constitutional law and on technology, crime and criminal justice.",
+    "Published **three research papers, two articles and a case comment** in peer-reviewed journals and academic publications.",
+    "Adjudicated **9+ national moot courts, mock trials and memorial evaluations**; mentor to student moot teams.",
+    "Enrolled **Advocate, Bar Council of Delhi**; Ph.D. Scholar at Amity University, Raipur (coursework 8.0 CGPA)."
+  ],
+  "achievements": [
+    "**Advocate** — Bar Council of Delhi",
+    "**UGC-NET Qualified** — 97.2 percentile",
+    "**Selected** — Court Clerk-cum-Research Assistant, Supreme Court of India (2021 vacancy)",
+    "**Editor** — Avalon Journal of Law"
+  ],
+  "certifications": [
+    "Diploma in ADR Systems — NLC, BVDU (Dec 2020)",
+    "Diploma in Anti-Corruption Laws — NLC, BVDU (Jun 2019)",
+    "DL-101E Intellectual Property — WIPO (May–Jul 2018)",
+    "Right to Information — LawSikho / iPleaders (Jun–Jul 2018)",
+    "First Information Report (FIR) — LawSikho / iPleaders (Jun–Jul 2018)",
+    "Liabilities under Tort — The Law Learners (Jul 2018)",
+    "Legality of Contracts in India — The Law Learners (Jul 2018)",
+    "Enforcement of Fundamental Rights — The Law Learners (Jul 2018)",
+    "Legal Provision for Protection of Women — The Law Learners (Jul 2018)"
+  ],
+  "experience": [
+    {
+      "role": "Assistant Professor (Law)",
+      "company": "Asian Law College, CCSU",
+      "companyNote": "",
+      "location": "Noida",
+      "dateRange": "Present",
+      "lines": [
+        "Faculty Coordinator, Moot Court Committee & R&D Cell; member of the Editorial Board, Avalon Journal of Law.",
+        "Mentor and judge at national moot courts, mock trials and memorial evaluations; conducted the Intra Moot Court Competition (Jan 2026) and Drug Awareness & Wellness Navigation with the Pro Bono Club (Jan 2026)."
+      ]
+    },
+    {
+      "role": "Assistant Professor (Law)",
+      "company": "Bihar Institute of Law",
+      "companyNote": "",
+      "location": "Patna",
+      "dateRange": "Since 10 Aug 2024 · 1 year",
+      "lines": [
+        "Full-time faculty member teaching law, with service on the institute's Moot Court Committee (2025)."
+      ]
+    },
+    {
+      "role": "Law Tutor",
+      "company": "Legal Om Judiciary Classes",
+      "companyNote": "",
+      "location": "Indore",
+      "dateRange": "Nov 2022 – Jul 2023",
+      "lines": [
+        "Tutored judiciary aspirants in legal reasoning and exam preparation."
+      ]
+    },
+    {
+      "role": "Legal Internships",
+      "company": "Ministry of Labour & Employment · Law Brief · High Court of Patna · Supreme Court of India",
+      "companyNote": "",
+      "location": "New Delhi & Patna",
+      "dateRange": "2017 – 2019",
+      "lines": [
+        "Ministry of Labour & Employment, New Delhi (2019); Law Brief, online (2018).",
+        "Adv. Rajeev Kumar, High Court of Patna (2017); Sr. Adv. K.P. Sunder Rao, Supreme Court of India (2017)."
+      ]
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Publications",
+      "column": "right",
+      "bodyType": "bullets",
+      "items": [
+        "**The Constitution of India: Structure, Principles and Interpretation** — co-authored book, NexJuris Publications (ISBN 978-81-182142-9-8).",
+        "**Technology, Crime and Criminal Justice: Contemporary Challenges & Future of Justice** — edited book, NexJuris Publications (ISBN 978-81-184161-8-0).",
+        "**Negotiated Justice in Criminal Law: Plea Bargaining and Procedural Safeguards** — *IJRSI*, Vol. 13(5), May 2026. doi.org/10.51244/IJRSI.2026.1305000059",
+        "**Digital Governance and Electronic Administration in Contemporary India** — *Accent Journal*, Vol. 11(05), May 2026.",
+        "**Same Sex Marriage and the Law: Rights, Recognition and Legal Battles** — *IJLLR*, Vol. VII, Issue II (ISSN 2582-8878).",
+        "**Religious Constitution or Constitutional Religion?** — *Journal of the Dept. of Legal Studies*, 2020 (ISSN 2395-5481, p. 265).",
+        "**Article 368: Boon or Bane** — *Jus Dicere*, 2018.",
+        "**Mr. X versus Hospital Z** — case comment, *NLUO Human Rights Law Journal*, Vol. III, July 2018."
+      ]
+    },
+    {
+      "title": "Adjudications & honours",
+      "column": "right",
+      "bodyType": "bullets",
+      "items": [
+        "Adjudged the **Lex Tech Challenge 2026** on AI in Legal Education, IILM University, Greater Noida (25 Aug 2026).",
+        "Judge, **1st All India Mock Trial Competition**, IILM University (2026); evaluated memorials at the **1st NMIMS Bengaluru National Moot Court Competition** (2026).",
+        "Judge, **3rd All India IILM Moot Court Competition** (2026); **4th Deo Mangal Memorial National Moot Court Competition**, Gopal Narayan Singh University (2026).",
+        "Judge, **Judex 3.0 — Surana & Surana National Human Rights Law Moot** (2025), Preliminary Round 2.",
+        "Judge, **Lex Explore 1st National Moot** (2022) and **1st Deo Mangal Memorial National Moot** (2022)."
+      ]
+    },
+    {
+      "title": "Conferences, FDPs & workshops",
+      "column": "right",
+      "bodyType": "bullets",
+      "items": [
+        "**Paper presentations:** 5th ALCICON International Conference on Technology, Law & Sustainability (Dec 2026); Digital Rights Management (Nov 2025); Cyber Laws Seminar (2018); Cruelty Laws in India (2017).",
+        "**FDPs:** Bridging Law & Social Sciences, Pro Bono India / Dr. D.Y. Patil Law College (Mar–Apr 2026); Interdisciplinary Research & Innovation, GNIOT (Mar 2026); Energy Engineering & Green Energy, ATAL/AICTE (Oct 2025 & Jan 2026).",
+        "**Workshops conducted:** Intra Moot Court Competition, Asian Law College (Jan 2026); Drug Awareness & Wellness Navigation, Pro Bono Club (Jan 2026).",
+        "**Workshops & webinars:** SCC Online Training (Dec 2025); Building Resilience & Managing Stress, ICPS (Sep 2025); Consumer Awareness (Jan 2026); Global Inclusion Summit (Nov–Dec 2025); Financial Frauds in the Digital Era (Nov 2025); Geographical Indications (Oct 2025)."
+      ]
+    },
+    {
+      "title": "Moot court & academic participation",
+      "column": "right",
+      "bodyType": "bullets",
+      "items": [
+        "**Moot court distinctions:** 2nd Best Advocate, Govindan Nambiar All India Moot (2019); 2nd Law Guru Moot (2019); 3rd Runners-Up, 1st Law Guru National Moot (2018); 3rd Consolation, Lex Assisto E-Memo (2018); P.B. Sawant National Moot (2017).",
+        "**Academic participations:** 4th Rank, Client Counseling (2016); Family Legal Aid Centre (2016); Manupatra (2017); Elocution & MUN (2017); 3rd GNLU Essay (2018); NLUOLJ Vol. 5 (2018); Our Legal World Essay (2019).",
+        "**Organisational roles:** Faculty Coordinator, Moot Court Committee & R&D Cell (ALC); Expert Opinion Panel (ClassMax); Editorial Board (Avalon Journal of Law); Moot Court Committee, Bihar Institute of Law (2025); Moot Court Society, NLC BVDU (2017–18); LEAF (2018–19)."
+      ]
+    },
+    {
+      "title": "Skills & interests",
+      "column": "left",
+      "icon": "🧭",
+      "bodyType": "bullets",
+      "items": [
+        "Moot court mentor; Microsoft Office & SCC Online.",
+        "Problem solving; learner's attitude; punctual and trustworthy.",
+        "Public speaking; interpersonal and written communication.",
+        "Interests: current affairs, news and music."
+      ]
+    }
+  ]
+}

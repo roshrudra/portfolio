@@ -1,0 +1,52 @@
+{
+  "heading": "An argument worth discussing?",
+  "headingAccent": "Let's talk.",
+  "intro": "I welcome conversations on guest lectures, moot court adjudication, doctoral research, editorial collaborations and teaching. Write with a little context — I'll reply as soon as I can.",
+  "meta": [
+    {
+      "label": "Based in",
+      "value": "New Delhi, India"
+    },
+    {
+      "label": "Available for",
+      "value": "Lectures, adjudication, research & editorial work"
+    },
+    {
+      "label": "Telephone",
+      "value": "+91-8999030810",
+      "linkLabel": "+91-8999030810",
+      "url": "tel:+918999030810"
+    },
+    {
+      "label": "Write to",
+      "value": "",
+      "linkLabel": "rosh.rudra@gmail.com",
+      "url": "mailto:rosh.rudra@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "value": "",
+      "linkLabel": "@roshrudra",
+      "url": "https://github.com/roshrudra"
+    }
+  ],
+  "form": {
+    "heading": "Send a note",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Name and affiliation",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@institution.edu",
+    "messageLabel": "What would you like to discuss?",
+    "messagePlaceholder": "A lecture, a moot, a paper, a collaboration — a few lines of context are enough…",
+    "submitLabel": "Open email draft",
+    "subjectPrefix": "Academic enquiry",
+    "statusMessage": "Opening your email app with your note ready to send…",
+    "note": "This opens your email app with the note ready to send. Nothing is stored on this site."
+  },
+  "footer": {
+    "tagline": "Law, taught with conscience. Research, written with consequence.",
+    "backToTop": "Back to top",
+    "location": "New Delhi, India · IST",
+    "credit": "Set in Fraunces & Instrument Sans. Designed with intent, built without a framework."
+  }
+}
