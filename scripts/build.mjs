@@ -286,6 +286,34 @@ const structuredData = {
 };
 site.seo.jsonLd = JSON.stringify(structuredData, null, 2).replace(/</g, "\\u003c");
 
+const manifest = {
+  name: site.seo.title,
+  short_name: site.name,
+  description: site.seo.description,
+  start_url: "/",
+  scope: "/",
+  display: "standalone",
+  background_color: "#0d1411",
+  theme_color: "#0d1411",
+  icons: [
+    {
+      src: "/assets/icons/icon-192.png?v=scales-2",
+      sizes: "192x192",
+      type: "image/png"
+    },
+    {
+      src: "/assets/icons/icon-512.png?v=scales-2",
+      sizes: "512x512",
+      type: "image/png"
+    },
+    {
+      src: "/assets/icons/favicon.svg?v=scales-2",
+      sizes: "any",
+      type: "image/svg+xml"
+    }
+  ]
+};
+
 const buildDate = new Date().toISOString().slice(0, 10);
 const view = {
   site,
@@ -332,7 +360,7 @@ const [notFound, robots, sitemap, headers] = await Promise.all([
 await rm(DIST, { recursive: true, force: true });
 await mkdir(DIST, { recursive: true });
 
-const staticFiles = ["styles.css", "script.js", "favicon.svg"];
+const staticFiles = ["styles.css", "script.js", "favicon.svg", "favicon.ico"];
 
 await Promise.all([
   writeFile(path.join(DIST, "index.html"), html),
@@ -340,6 +368,7 @@ await Promise.all([
   writeFile(path.join(DIST, "robots.txt"), robots),
   writeFile(path.join(DIST, "sitemap.xml"), sitemap),
   writeFile(path.join(DIST, "_headers"), headers),
+  writeFile(path.join(DIST, "site.webmanifest"), JSON.stringify(manifest, null, 2)),
   ...staticFiles.map((file) => cp(path.join(ROOT, file), path.join(DIST, file))),
   cp(path.join(ROOT, "admin"), path.join(DIST, "admin"), { recursive: true }),
   cp(path.join(ROOT, "assets"), path.join(DIST, "assets"), { recursive: true }),
