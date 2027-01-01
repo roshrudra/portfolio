@@ -67,7 +67,7 @@
         <a href="#experience"><span><i class="scales-icon" aria-hidden="true"></i> 04</span>Career</a>
         <a href="#contact"><span><i class="scales-icon" aria-hidden="true"></i> 05</span>Contact</a>
         <a class="nav-cta" href="{{experience.resumeHref}}" download="{{experience.resumeFileName}}" aria-label="Download curriculum vitae as PDF">Curriculum vitae
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2v8.2M4.4 7.4 8 11l3.6-3.6M3 13.6h10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
       </nav>
 
@@ -82,7 +82,7 @@
           </svg>
         </button>
         <a class="header-cta" href="{{experience.resumeHref}}" download="{{experience.resumeFileName}}" aria-label="Download curriculum vitae as PDF">Curriculum vitae
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2v8.2M4.4 7.4 8 11l3.6-3.6M3 13.6h10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
           <span></span><span></span>
@@ -377,7 +377,7 @@
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <dl class="contact-meta">
-              {{#contact.meta}}<div><dt>{{label}}</dt><dd>{{#url}}<a href="{{url}}"{{^isMail}} target="_blank" rel="noreferrer noopener"{{/isMail}}>{{linkLabel}}</a>{{/url}}{{^url}}{{value}}{{/url}}</dd></div>{{/contact.meta}}
+              {{#contact.meta}}<div><dt>{{#emoji}}<span class="meta-emoji" aria-hidden="true">{{emoji}}</span>{{/emoji}}{{label}}</dt><dd>{{#url}}<a href="{{url}}"{{^isMail}} target="_blank" rel="noreferrer noopener"{{/isMail}}>{{linkLabel}}</a>{{/url}}{{^url}}{{value}}{{/url}}</dd></div>{{/contact.meta}}
             </dl>
           </div>
 

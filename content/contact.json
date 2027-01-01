@@ -4,44 +4,52 @@
   "intro": "I welcome conversations on guest lectures, moot court adjudication, doctoral research, editorial collaborations and teaching. Write with a little context — I'll reply as soon as I can.",
   "meta": [
     {
+      "emoji": "📍",
       "label": "Based in",
       "value": "New Delhi, India"
     },
     {
+      "emoji": "🎓",
       "label": "Available for",
       "value": "Lectures, adjudication, research & editorial work"
     },
     {
+      "emoji": "📞",
       "label": "Telephone",
       "value": "+91-8999030810",
       "linkLabel": "+91-8999030810",
       "url": "tel:+918999030810"
     },
     {
+      "emoji": "✉️",
       "label": "Write to",
       "value": "",
       "linkLabel": "rosh.rudra@gmail.com",
       "url": "mailto:rosh.rudra@gmail.com"
     },
     {
+      "emoji": "💻",
       "label": "GitHub",
       "value": "",
       "linkLabel": "@roshrudra",
       "url": "https://github.com/roshrudra"
     },
     {
+      "emoji": "💼",
       "label": "LinkedIn",
       "value": "",
       "linkLabel": "in/rudraroshan",
       "url": "https://www.linkedin.com/in/rudraroshan"
     },
     {
+      "emoji": "🆔",
       "label": "ORCID",
       "value": "",
       "linkLabel": "0009-0002-9569-3091",
       "url": "https://orcid.org/0009-0002-9569-3091"
     },
     {
+      "emoji": "🌐",
       "label": "Portfolio",
       "value": "",
       "linkLabel": "rudraroshan.pages.dev",

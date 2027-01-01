@@ -593,6 +593,11 @@ collections:
             widget: list
             summary: "{{label}} — {{value}}{{linkLabel}}"
             fields:
+              - name: emoji
+                label: Emoji
+                widget: string
+                required: false
+                hint: "Shown before the label in the contact band (for example: 📍)."
               - name: label
                 label: Label
                 widget: string
