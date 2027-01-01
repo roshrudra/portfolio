@@ -81,7 +81,7 @@ Open **http://localhost:8125/**.
 ├── docs/
 │   └── cms-setup.md          # One-time GitHub OAuth / CMS setup guide
 ├── media/
-│   ├── rudra-roshan.jpg      # Portrait (square crop is handled in CSS)
+│   ├── rudra-roshan.jpg      # Portrait (cropped in CSS)
 │   └── og-image.jpg          # Generated 1200 × 630 social card
 ├── scripts/
 │   ├── build.mjs             # Content validation + static site generation
@@ -132,7 +132,7 @@ The CV is generated on every build from the single template with `"activeTemplat
 
 `resume.pdf` equals the digital variant unless the active template sets `header.showLinkUrls` to `true`, in which case it uses the print variant. The active template (`template-1.json`) sets it to `true` and fills `linkedinUrl`, `orcidUrl` and `portfolioUrl`, so the CV shows a **LinkedIn | ORCID | Portfolio** bar with icons and URLs under the academic profile. By default the header and career links download it as `Rudra-Roshan-CV.pdf`.
 
-**Resume with image:** the career credentials card also offers **Download resume with image**, which downloads `Rudra-Roshan-Resume-with-Image.pdf`. That file is stored at `media/resume-with-image.pdf`; the build copies it as-is to `/media/resume-with-image.pdf` (it is never regenerated). Its page 1 shows the emoji profile links for LinkedIn, ORCID and the portfolio directly below *ACADEMIC PROFILE* and above the *WORK EXPERIENCE* heading, with clickable link annotations. To replace it, overwrite `media/resume-with-image.pdf` with the new file using the same name. Its button label is editable as `resumeImageLabel` under Career → Credentials in the CMS.
+**Resume with image:** the career credentials card also offers **Download resume with image**, which downloads `Rudra-Roshan-Resume-with-Image.pdf`. That file is stored at `media/resume-with-image.pdf`; the build copies it as-is to `/media/resume-with-image.pdf` (it is never regenerated). Its page 1 shows profile links with icons for LinkedIn (brand mark), ORCID and the portfolio directly below *ACADEMIC PROFILE* and above the *WORK EXPERIENCE* heading, with clickable link annotations, and the right column is spaced to finish just above the footer. To replace it, overwrite `media/resume-with-image.pdf` with the new file using the same name. Its button label is editable as `resumeImageLabel` under Career → Credentials in the CMS.
 
 Useful details:
 

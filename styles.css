@@ -1202,43 +1202,6 @@ body.nav-open .menu-toggle span:last-child {
   color: var(--accent-text);
 }
 
-.visual-note {
-  position: absolute;
-  right: calc(100% + 14px);
-  bottom: 26px;
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 11px 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--panel);
-  box-shadow: var(--shadow);
-  white-space: nowrap;
-}
-
-.visual-note span {
-  color: var(--accent-text);
-  font-family: var(--font-display);
-  font-size: 1rem;
-  line-height: 1.2;
-}
-
-.visual-note span.scales-icon {
-  width: 20px;
-  height: 20px;
-  border-radius: 3px;
-}
-
-.visual-note p {
-  color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 0.56rem;
-  letter-spacing: 0.1em;
-  line-height: 1.65;
-  text-transform: uppercase;
-}
-
 .hero-bottom {
   display: flex;
   align-items: flex-end;
@@ -3284,17 +3247,6 @@ body.nav-open .menu-toggle span:last-child {
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1240px) {
-  .visual-note {
-    position: static;
-    width: fit-content;
-    margin-top: 12px;
-    margin-left: auto;
-    box-shadow: none;
-    white-space: normal;
-  }
-}
-
 @media (max-width: 1120px) {
   .primary-nav {
     gap: 16px;
@@ -3707,10 +3659,6 @@ body.nav-open .menu-toggle span:last-child {
 
   .hero-actions .button {
     flex: 1 1 auto;
-  }
-
-  .visual-note {
-    margin-top: 12px;
   }
 
   .hero-seal {

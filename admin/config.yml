@@ -83,7 +83,7 @@ collections:
                 label: Image
                 widget: image
                 choose_url: false
-                hint: Square or near-square portrait. The build reads the real dimensions.
+                hint: Portrait image. The build reads the real dimensions; the frame crops in CSS.
               - name: alt
                 label: Alt text
                 widget: string
@@ -103,17 +103,13 @@ collections:
                 label: Status value
                 widget: string
               - name: tagLeft
-                label: Footer tag (left)
+                label: Footer motto (left)
                 widget: string
+                hint: "Shown beneath the portrait, for example: Read closely."
               - name: tagRight
-                label: Footer tag (right)
+                label: Footer motto (right)
                 widget: string
-              - name: noteTop
-                label: Note (first line)
-                widget: string
-              - name: noteBottom
-                label: Note (second line)
-                widget: string
+                hint: "Shown beneath the portrait, for example: Argue clearly."
           - name: stats
             label: Record at a glance
             label_singular: Stat

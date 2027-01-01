@@ -94,7 +94,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <path d="M1114 506H1132V488" fill="none" stroke="#d8a84e" stroke-width="2"/>
   <text x="852" y="109" font-family="Menlo, monospace" font-size="7.4" fill="#f3ede0" fill-opacity=".46" letter-spacing="1.2">PLATE 01 / THE ACADEMIC</text>
   <text x="1118" y="109" text-anchor="end" font-family="Menlo, monospace" font-size="7.4" fill="#e4bb6c" letter-spacing="1.2">2026</text>
-  <image href="${portraitUri}" x="850" y="124" width="270" height="270" preserveAspectRatio="xMidYMid slice" clip-path="url(#photo)" filter="url(#mono)"/>
+  <image href="${portraitUri}" x="850" y="124" width="270" height="270" preserveAspectRatio="xMidYMin slice" clip-path="url(#photo)" filter="url(#mono)"/>
   <rect x="850" y="124" width="270" height="270" fill="url(#fade)"/>
   <rect x="850" y="124" width="270" height="270" fill="#d8a84e" fill-opacity=".1"/>
   <rect x="850" y="124" width="270" height="270" fill="none" stroke="#f3ede0" stroke-opacity=".2"/>
@@ -112,8 +112,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <text x="878" y="439" font-family="'Iowan Old Style', Palatino, Georgia, serif" font-size="18" fill="#f3ede0">Ph.D. in Law</text>
   <text x="1118" y="438" text-anchor="end" font-family="Menlo, monospace" font-size="17" fill="#e4bb6c">+</text>
   <line x1="852" y1="458" x2="1118" y2="458" stroke="#f3ede0" stroke-opacity=".14" stroke-width="1"/>
-  <text x="852" y="478" font-family="Menlo, monospace" font-size="7.2" fill="#f3ede0" fill-opacity=".46" letter-spacing="1.1">CONSTITUTIONAL LAW</text>
-  <text x="1118" y="478" text-anchor="end" font-family="Menlo, monospace" font-size="7.2" fill="#e4bb6c" letter-spacing="1.1">CRIMINAL JUSTICE</text>
+  <text x="852" y="478" font-family="Menlo, monospace" font-size="7.2" fill="#f3ede0" fill-opacity=".46" letter-spacing="1.1">READ CLOSELY.</text>
+  <text x="1118" y="478" text-anchor="end" font-family="Menlo, monospace" font-size="7.2" fill="#e4bb6c" letter-spacing="1.1">ARGUE CLEARLY.</text>
 </svg>`;
 
 const tmp = await mkdtemp(path.join(os.tmpdir(), "rudra-og-"));
