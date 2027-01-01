@@ -377,7 +377,7 @@
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <dl class="contact-meta">
-              {{#contact.meta}}<div><dt>{{#emoji}}<span class="meta-emoji" aria-hidden="true">{{emoji}}</span>{{/emoji}}{{label}}</dt><dd>{{#url}}<a href="{{url}}"{{^isMail}} target="_blank" rel="noreferrer noopener"{{/isMail}}>{{linkLabel}}</a>{{/url}}{{^url}}{{value}}{{/url}}</dd></div>{{/contact.meta}}
+              {{#contact.meta}}<div><dt>{{#icon}}<img class="meta-icon" src="{{icon}}" alt="" width="22" height="22">{{/icon}}{{^icon}}{{#emoji}}<span class="meta-emoji" aria-hidden="true">{{emoji}}</span>{{/emoji}}{{/icon}}{{label}}</dt><dd>{{#url}}<a href="{{url}}"{{^isMail}} target="_blank" rel="noreferrer noopener"{{/isMail}}>{{linkLabel}}</a>{{/url}}{{^url}}{{value}}{{/url}}</dd></div>{{/contact.meta}}
             </dl>
           </div>
 

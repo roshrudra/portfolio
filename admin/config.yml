@@ -593,6 +593,11 @@ collections:
             widget: list
             summary: "{{label}} — {{value}}{{linkLabel}}"
             fields:
+              - name: icon
+                label: Icon image
+                widget: string
+                required: false
+                hint: "Optional image path such as /assets/icons/linkedin.png. Overrides the emoji."
               - name: emoji
                 label: Emoji
                 widget: string

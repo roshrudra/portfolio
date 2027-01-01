@@ -2903,6 +2903,17 @@ body.nav-open .menu-toggle span:last-child {
   line-height: 1;
 }
 
+.meta-icon {
+  display: block;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  background: #0a66c2;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(17, 26, 20, 0.22), 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
 .contact-meta dd {
   margin-top: 5px;
   color: var(--contact-ink);
@@ -2916,6 +2927,7 @@ body.nav-open .menu-toggle span:last-child {
   text-decoration: underline;
   text-decoration-color: var(--contact-line-strong);
   text-underline-offset: 3px;
+  white-space: nowrap;
   transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 

@@ -31,21 +31,22 @@
       "emoji": "💻",
       "label": "GitHub",
       "value": "",
-      "linkLabel": "@roshrudra",
+      "linkLabel": "github.com/roshrudra",
       "url": "https://github.com/roshrudra"
     },
     {
       "emoji": "💼",
+      "icon": "/assets/icons/linkedin.png",
       "label": "LinkedIn",
       "value": "",
-      "linkLabel": "in/rudraroshan",
+      "linkLabel": "linkedin.com/in/rudraroshan",
       "url": "https://www.linkedin.com/in/rudraroshan"
     },
     {
       "emoji": "🆔",
       "label": "ORCID",
       "value": "",
-      "linkLabel": "0009-0002-9569-3091",
+      "linkLabel": "orcid.org/0009-0002-9569-3091",
       "url": "https://orcid.org/0009-0002-9569-3091"
     },
     {
