@@ -62,7 +62,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <circle cx="93" cy="88" r="16" fill="none" stroke="#d8a84e" stroke-opacity=".35" stroke-width="1"/>
   <text x="93" y="94" text-anchor="middle" font-family="'Iowan Old Style', Palatino, Georgia, serif" font-size="16" font-weight="600" fill="#f0cb86" letter-spacing="-.5">RR</text>
   <text x="126" y="86" font-family="'Avenir Next', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" fill="#f3ede0" letter-spacing="2.6">RUDRA ROSHAN</text>
-  <text x="126" y="103" font-family="Menlo, monospace" font-size="8.2" fill="#a8946c" letter-spacing="1.9">LAW · TEACHING · RESEARCH</text>
+  <text x="126" y="103" font-family="Menlo, monospace" font-size="8.2" fill="#a8946c" letter-spacing="1.9">LAW PROFESSOR, AUTHOR AND RESEARCHER</text>
 
   <!-- Hero copy -->
   <line x1="72" y1="168" x2="100" y2="168" stroke="#d8a84e" stroke-width="1.2"/>

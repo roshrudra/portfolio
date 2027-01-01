@@ -1,7 +1,7 @@
 {
   "heading": "Written to be cited,",
   "headingAccent": "not merely counted.",
-  "intro": "Books, journal papers and commentary — each one an attempt to make a legal question clearer, and to leave the reader with a better argument than the one they arrived with.",
+  "intro": "Books, journal papers and commentary — each written to make a legal question clearer, and to leave the reader with a better argument than the one they arrived with.",
   "filterLabels": {
     "all": "All scholarship",
     "books": "Books",
@@ -338,13 +338,13 @@
             "value": "Human rights law"
           }
         ],
-        "situation": "A case note takes a judicial decision seriously on its own terms — its facts, its reasoning and its consequences for the rights at stake.",
+        "situation": "A judgment is more than an outcome. This comment reads the decision on its own terms — the facts that mattered, the reasoning the court chose and the consequences for the rights at stake.",
         "changes": [
           "Sets out the decision and the facts material to the court's reasoning.",
           "Situates the holding within the vocabulary of human rights law.",
           "Offers a critical reading of the judgment's implications."
         ],
-        "outcome": "A concise case comment that places the decision in the wider framework of human rights law.",
+        "outcome": "A concise case comment that places the ruling within the wider framework of human rights law — and shows why its reasoning matters beyond the parties.",
         "footer": "NLUO Human Rights Law Journal · Vol. III, July 2018",
         "ctaLabel": "Discuss this comment"
       }

@@ -3298,7 +3298,7 @@ body.nav-open .menu-toggle span:last-child {
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1160px) {
   .primary-nav {
     position: fixed;
     top: var(--header-h);
