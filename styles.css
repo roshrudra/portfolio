@@ -2908,10 +2908,9 @@ body.nav-open .menu-toggle span:last-child {
   flex: none;
   width: 22px;
   height: 22px;
-  border-radius: 5px;
-  background: #0a66c2;
-  object-fit: cover;
-  box-shadow: 0 0 0 1px rgba(17, 26, 20, 0.22), 0 1px 0 rgba(255, 255, 255, 0.24);
+  border-radius: 2px;
+  object-fit: contain;
+  box-shadow: 0 0 0 1px rgba(17, 26, 20, 0.18), 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .contact-meta dd {
